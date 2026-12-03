@@ -3583,6 +3583,48 @@
       }
     }
   },
+  "openDataTitle": "Nền tảng dữ liệu mở Luotopia",
+  "openDataRead": "Đọc",
+  "openDataHeaders": "Tiêu đề yêu cầu: {key} và {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "Mở tài liệu API",
+  "openDataGovernedEdit": "Gửi chỉnh sửa để xét duyệt",
+  "openDataWhuBound": "Đã liên kết danh tính sinh viên WHU.",
+  "openDataWhuRequired": "Bạn có thể tạo khóa chỉ đọc khi chưa liên kết. Để dùng dining:write, hãy liên kết danh tính sinh viên WHU trong phần cài đặt tài khoản.",
+  "openDataSessionRequired": "Hãy đăng nhập trong ứng dụng để quản lý khóa.",
+  "openDataDiningPreset": "Đọc và sửa dữ liệu ăn uống",
+  "openDataScopeRequired": "Chọn ít nhất một quyền.",
+  "openDataLimitHint": "Giới hạn yêu cầu là tùy chọn. Để trống hoặc nhập 0 để dùng giới hạn của tài khoản.",
+  "openDataInvalidLimit": "Nhập một số nguyên lớn hơn hoặc bằng 0.",
+  "openDataRotate": "Thay khóa",
+  "openDataRotateConfirm": "Thay khóa {name}? Khóa và mã bí mật hiện tại sẽ mất hiệu lực ngay.",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "Đã thay khóa",
+  "openDataCopyCredentials": "Sao chép thông tin xác thực",
+  "openDataCopyCurl": "Sao chép lệnh curl",
+  "openDataLastUsed": "Lần dùng gần nhất: {date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "Thông tin xác thực API",
   "authApiCredentialCreate": "Tạo thông tin xác thực",
   "authApiCredentialName": "Tên",
@@ -3615,9 +3657,9 @@
   "authRecoveryCodesSavedConfirmation": "Tôi đã lưu an toàn các mã khôi phục này.",
   "authApiCredentialEdit": "Chỉnh sửa thông tin xác thực API",
   "authApiCredentialScopesHint": "Phạm vi cách nhau bằng dấu phẩy (all cho mọi phạm vi)",
-  "authApiCredentialMonthlyLimitHint": "Giới hạn yêu cầu hàng tháng (0 kế thừa giới hạn tài khoản)",
-  "authApiCredentialMinuteLimitHint": "Yêu cầu mỗi phút (0 kế thừa giới hạn tài khoản)",
-  "authApiCredentialHourLimitHint": "Yêu cầu mỗi giờ (0 kế thừa giới hạn tài khoản)",
+  "authApiCredentialMonthlyLimitHint": "Giới hạn yêu cầu hàng tháng",
+  "authApiCredentialMinuteLimitHint": "Yêu cầu mỗi phút",
+  "authApiCredentialHourLimitHint": "Yêu cầu mỗi giờ",
   "authApiCredentialEffectiveLimits": "Giới hạn API tài khoản đang áp dụng",
   "authApiCredentialLoadingLimits": "Đang tải giới hạn API tài khoản...",
   "authApiCredentialUsageMinute": "Phút",
@@ -3801,7 +3843,7 @@
   "authSessionsSignOutCurrentWarning": "Đây là thiết bị bạn đang dùng. Đăng xuất sẽ khiến thiết bị này thoát ngay lập tức và bạn sẽ cần đăng nhập lại.",
   "ipLocationRegion": "Khu vực: {region}",
   "ipLocationIsp": "Nhà mạng: {isp}",
-  "authApiCredentialsSubtitle": "Quản lý khóa API để truy cập từ bên ngoài",
+  "authApiCredentialsSubtitle": "Chỉ có thể đăng ký khóa API của nền tảng dữ liệu mở trong ứng dụng Luotopia.",
   "authChangePassword": "Đổi mật khẩu",
   "authDeleteAccountStepVerifyTitle": "Xác minh danh tính của bạn",
   "authDeleteAccountStepVerifySubtitle": "Việc xóa tài khoản cần thêm một lần xác minh. Hãy dùng bất kỳ phương thức nào đã bật trên tài khoản của bạn.",
@@ -7209,7 +7251,18 @@
       }
     }
   },
-  "diningRewardState": "{reward, select, pending_review {Chờ duyệt} pending {Chờ quyết toán thưởng} awarded {Đã cộng: {amount} Karma} reversed {Đã thu hồi thưởng} not_eligible {Không đủ điều kiện nhận thưởng} daily_cap {Đã đạt giới hạn thưởng hằng ngày} other {Chờ quyết toán thưởng}}",
+  "diningRewardDailyCap": "Giới hạn thưởng hằng ngày (−1 là không giới hạn)",
+  "diningDailyCapValidation": "Nhập số nguyên từ −1 đến 10000",
+  "diningShopIdentifier": "Quán số {id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "Quán tạm ngừng đề xuất",
+  "diningContributionsSuspended": "Quyền đóng góp về ăn uống của bạn đã bị tạm ngừng",
+  "diningNoConsoleActions": "Không có thao tác quản trị ăn uống nào",
+  "diningRewardState": "{reward, select, pending_review {Chờ duyệt} pending {Chờ quyết toán thưởng} awarded {Đã cộng: {amount} Karma} reversed {Đã thu hồi thưởng} not_eligible {Không đủ điều kiện nhận thưởng} daily_cap {Đã đạt giới hạn thưởng hằng ngày} pending_award {{amount, plural, =0 {Thưởng chờ cấp} other {Thưởng chờ cấp: {amount} Karma}}} pending_reversal {Đang chờ thu hồi thưởng} disabled {Thưởng: đã tắt} other {Không rõ trạng thái thưởng}}",
   "@diningRewardState": {
     "placeholders": {
       "reward": {

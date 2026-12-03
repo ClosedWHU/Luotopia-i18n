@@ -3532,6 +3532,48 @@
       }
     }
   },
+  "openDataTitle": "루오토피아 오픈 데이터 플랫폼",
+  "openDataRead": "읽기",
+  "openDataHeaders": "요청 헤더: {key} 및 {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "API 문서 열기",
+  "openDataGovernedEdit": "수정 사항을 심사에 제출",
+  "openDataWhuBound": "우한대학교 학생 신원이 연결되었습니다.",
+  "openDataWhuRequired": "신원을 연결하지 않아도 읽기 전용 키를 만들 수 있습니다. dining:write 권한을 신청하려면 계정 설정에서 우한대학교 학생 신원을 연결하세요.",
+  "openDataSessionRequired": "키를 관리하려면 앱에서 로그인하세요.",
+  "openDataDiningPreset": "식당 데이터 읽기 및 편집",
+  "openDataScopeRequired": "권한을 하나 이상 선택하세요.",
+  "openDataLimitHint": "요청 한도는 선택 사항입니다. 비워 두거나 0을 입력하면 계정 한도가 적용됩니다.",
+  "openDataInvalidLimit": "0 이상의 정수를 입력하세요.",
+  "openDataRotate": "키 재발급",
+  "openDataRotateConfirm": "{name} 키를 재발급할까요? 기존 키와 시크릿은 즉시 사용할 수 없게 됩니다.",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "키 재발급 완료",
+  "openDataCopyCredentials": "인증 정보 복사",
+  "openDataCopyCurl": "curl 명령 복사",
+  "openDataLastUsed": "최근 사용일: {date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "API 자격 증명",
   "authApiCredentialCreate": "자격 증명 만들기",
   "authApiCredentialName": "이름",
@@ -3564,9 +3606,9 @@
   "authRecoveryCodesSavedConfirmation": "복구 코드를 안전하게 저장했습니다.",
   "authApiCredentialEdit": "API 자격 증명 수정",
   "authApiCredentialScopesHint": "범위를 쉼표로 구분하여 입력하세요(모든 범위는 all)",
-  "authApiCredentialMonthlyLimitHint": "월간 요청 한도(0은 계정 한도 상속)",
-  "authApiCredentialMinuteLimitHint": "분당 요청 수(0은 계정 한도 상속)",
-  "authApiCredentialHourLimitHint": "시간당 요청 수(0은 계정 한도 상속)",
+  "authApiCredentialMonthlyLimitHint": "월간 요청 한도",
+  "authApiCredentialMinuteLimitHint": "분당 요청 수",
+  "authApiCredentialHourLimitHint": "시간당 요청 수",
   "authApiCredentialEffectiveLimits": "적용되는 계정 API 한도",
   "authApiCredentialLoadingLimits": "계정 API 한도를 불러오는 중...",
   "authApiCredentialUsageMinute": "분",
@@ -3750,7 +3792,7 @@
   "authSessionsSignOutCurrentWarning": "현재 사용 중인 기기입니다. 로그아웃하면 이 기기에서도 즉시 로그아웃되며 다시 로그인해야 합니다.",
   "ipLocationRegion": "지역: {region}",
   "ipLocationIsp": "통신사: {isp}",
-  "authApiCredentialsSubtitle": "외부 접근용 API 키를 관리합니다",
+  "authApiCredentialsSubtitle": "오픈 데이터 플랫폼 API 키는 루오토피아 앱에서만 등록할 수 있습니다.",
   "authChangePassword": "비밀번호 변경",
   "authDeleteAccountStepVerifyTitle": "본인 인증",
   "authDeleteAccountStepVerifySubtitle": "계정을 삭제하려면 인증을 한 번 더 해야 합니다. 계정에 활성화된 방법 중 아무거나 사용하세요.",
@@ -7226,7 +7268,18 @@
       }
     }
   },
-  "diningRewardState": "{reward, select, pending_review {검토 대기} pending {보상 정산 대기} awarded {지급됨: {amount} Karma} reversed {보상 회수됨} not_eligible {보상 대상이 아님} daily_cap {일일 보상 한도 도달} other {보상 정산 대기}}",
+  "diningRewardDailyCap": "일일 보상 한도(−1은 무제한)",
+  "diningDailyCapValidation": "−1에서 10000 사이의 정수를 입력하세요",
+  "diningShopIdentifier": "매장 번호 {id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "추천 중단 매장",
+  "diningContributionsSuspended": "식당 정보 기여 권한이 정지되었습니다",
+  "diningNoConsoleActions": "사용 가능한 식당 관리 작업이 없습니다",
+  "diningRewardState": "{reward, select, pending_review {검토 대기} pending {보상 정산 대기} awarded {지급됨: {amount} Karma} reversed {보상 회수됨} not_eligible {보상 대상이 아님} daily_cap {일일 보상 한도 도달} pending_award {{amount, plural, =0 {보상 지급 대기} other {보상 지급 대기: {amount} Karma}}} pending_reversal {보상 회수 대기 중} disabled {보상: 비활성화} other {보상 상태를 알 수 없습니다}}",
   "@diningRewardState": {
     "placeholders": {
       "reward": {

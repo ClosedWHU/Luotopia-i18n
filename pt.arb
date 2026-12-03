@@ -3480,6 +3480,48 @@
       }
     }
   },
+  "openDataTitle": "Plataforma de dados abertos da Luotopia",
+  "openDataRead": "Leitura",
+  "openDataHeaders": "Cabeçalhos da requisição: {key} e {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "Ver documentação da API",
+  "openDataGovernedEdit": "Enviar alterações para revisão",
+  "openDataWhuBound": "Identidade estudantil da WHU vinculada.",
+  "openDataWhuRequired": "Você pode criar chaves somente para leitura. Para solicitar dining:write, vincule sua identidade estudantil da WHU nas configurações da conta.",
+  "openDataSessionRequired": "Entre pelo aplicativo para gerenciar chaves.",
+  "openDataDiningPreset": "Ler e editar dados de alimentação",
+  "openDataScopeRequired": "Selecione pelo menos uma permissão.",
+  "openDataLimitHint": "Os limites são opcionais. Deixe o campo em branco ou digite 0 para usar o limite da conta.",
+  "openDataInvalidLimit": "Digite um número inteiro maior ou igual a zero.",
+  "openDataRotate": "Renovar chave",
+  "openDataRotateConfirm": "Renovar {name}? A chave e o segredo atuais deixarão de funcionar imediatamente.",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "Chave renovada",
+  "openDataCopyCredentials": "Copiar credenciais",
+  "openDataCopyCurl": "Copiar comando curl",
+  "openDataLastUsed": "Último uso: {date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "Credenciais de API",
   "authApiCredentialCreate": "Criar credencial",
   "authApiCredentialName": "Nome",
@@ -3512,9 +3554,9 @@
   "authRecoveryCodesSavedConfirmation": "Salvei estes códigos de recuperação em segurança.",
   "authApiCredentialEdit": "Editar credencial de API",
   "authApiCredentialScopesHint": "Escopos separados por vírgulas (all para todos os escopos)",
-  "authApiCredentialMonthlyLimitHint": "Limite mensal de solicitações (0 herda o limite da conta)",
-  "authApiCredentialMinuteLimitHint": "Solicitações por minuto (0 herda o limite da conta)",
-  "authApiCredentialHourLimitHint": "Solicitações por hora (0 herda o limite da conta)",
+  "authApiCredentialMonthlyLimitHint": "Limite mensal de solicitações",
+  "authApiCredentialMinuteLimitHint": "Solicitações por minuto",
+  "authApiCredentialHourLimitHint": "Solicitações por hora",
   "authApiCredentialEffectiveLimits": "Limites efetivos de API da conta",
   "authApiCredentialLoadingLimits": "Carregando limites de API da conta...",
   "authApiCredentialUsageMinute": "Minuto",
@@ -3698,7 +3740,7 @@
   "authSessionsSignOutCurrentWarning": "Este é o seu dispositivo atual. Sair encerrará imediatamente esta sessão e você precisará entrar novamente.",
   "ipLocationRegion": "Região: {region}",
   "ipLocationIsp": "Operadora: {isp}",
-  "authApiCredentialsSubtitle": "Gerencie chaves de API para acesso externo",
+  "authApiCredentialsSubtitle": "Cadastre chaves da API de dados abertos exclusivamente no aplicativo Luotopia.",
   "authChangePassword": "Alterar senha",
   "authDeleteAccountStepVerifyTitle": "Verifique sua identidade",
   "authDeleteAccountStepVerifySubtitle": "Excluir sua conta exige mais uma verificação. Use qualquer método ativado na sua conta.",
@@ -7160,7 +7202,18 @@
       }
     }
   },
-  "diningRewardState": "{reward, select, pending_review {Aguardando análise} pending {Recompensa pendente} awarded {Creditado: {amount} Karma} reversed {Recompensa estornada} not_eligible {Não elegível para recompensa} daily_cap {Limite diário de recompensas atingido} other {Recompensa pendente}}",
+  "diningRewardDailyCap": "Limite diário de recompensas (−1 para ilimitado)",
+  "diningDailyCapValidation": "Introduza um inteiro entre −1 e 10000",
+  "diningShopIdentifier": "Estabelecimento n.º {id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "Estabelecimentos suspensos",
+  "diningContributionsSuspended": "As suas contribuições de restauração estão suspensas",
+  "diningNoConsoleActions": "Nenhuma ação administrativa disponível",
+  "diningRewardState": "{reward, select, pending_review {Aguardando análise} pending {Recompensa pendente} awarded {Creditado: {amount} Karma} reversed {Recompensa estornada} not_eligible {Não elegível para recompensa} daily_cap {Limite diário de recompensas atingido} pending_award {{amount, plural, =0 {Recompensa pendente} other {Recompensa pendente: {amount} Karma}}} pending_reversal {Reversão da recompensa pendente} disabled {Recompensa: desativada} other {Estado de recompensa indisponível}}",
   "@diningRewardState": {
     "placeholders": {
       "reward": {

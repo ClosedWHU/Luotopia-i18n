@@ -3422,6 +3422,48 @@
       }
     }
   },
+  "openDataTitle": "珞珈开放数据平台",
+  "openDataRead": "读取",
+  "openDataHeaders": "请求标头：{key} 同 {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "睇 API 文档",
+  "openDataGovernedEdit": "提交修改，审核后生效",
+  "openDataWhuBound": "已绑定武大学生身份。",
+  "openDataWhuRequired": "未绑定都可以建立只读密钥。要用 dining:write，请喺账号设置绑好武大学生身份。",
+  "openDataSessionRequired": "请喺 App 登入先可以管理密钥。",
+  "openDataDiningPreset": "今日食乜读写",
+  "openDataScopeRequired": "请最少拣一项权限。",
+  "openDataLimitHint": "请求上限可以唔填。留空或者填 0 就会用返账号上限。",
+  "openDataInvalidLimit": "请输入零或正整数。",
+  "openDataRotate": "更换密钥",
+  "openDataRotateConfirm": "要换「{name}」嘅密钥？而家嘅 Key 同 Secret 会即刻失效。",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "密钥已更换",
+  "openDataCopyCredentials": "复制凭据",
+  "openDataCopyCurl": "复制 curl 指令",
+  "openDataLastUsed": "上次用喺 {date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "API 凭证",
   "authApiCredentialCreate": "创建凭证",
   "authApiCredentialName": "名称",
@@ -3446,9 +3488,9 @@
   "authRecoveryCodesSavedConfirmation": "我已经安全保存咗呢啲恢复码。",
   "authApiCredentialEdit": "编辑 API 凭证",
   "authApiCredentialScopesHint": "权限范围用逗号分隔（all 代表全部范围）",
-  "authApiCredentialMonthlyLimitHint": "每月请求上限（0 即沿用账户上限）",
-  "authApiCredentialMinuteLimitHint": "每分钟请求数（0 即沿用账户上限）",
-  "authApiCredentialHourLimitHint": "每小时请求数（0 即沿用账户上限）",
+  "authApiCredentialMonthlyLimitHint": "每月请求上限",
+  "authApiCredentialMinuteLimitHint": "每分钟请求数",
+  "authApiCredentialHourLimitHint": "每小时请求数",
   "authApiCredentialEffectiveLimits": "生效紧嘅账户 API 限制",
   "authApiCredentialLoadingLimits": "加载紧账户 API 限制…",
   "authApiCredentialUsageMinute": "分钟",
@@ -3632,7 +3674,7 @@
   "authSessionsSignOutCurrentWarning": "呢部系你依家用紧嘅设备，登出之后本机会即刻退出登入，要重新登入。",
   "ipLocationRegion": "地区：{region}",
   "ipLocationIsp": "电讯商：{isp}",
-  "authApiCredentialsSubtitle": "管理畀外部访问用嘅 API 密钥",
+  "authApiCredentialsSubtitle": "开放数据平台嘅 API 密钥只可以喺珞珈 App 注册。",
   "authChangePassword": "更改密码",
   "authDeleteAccountStepVerifyTitle": "验证你嘅身份",
   "authDeleteAccountStepVerifySubtitle": "删除账号之前要再验证一次身份，用账号已经开启嘅任意方式就得。",
@@ -7213,7 +7255,18 @@
       }
     }
   },
-  "diningRewardState": "{reward, select, pending_review {待审核} pending {奖励待结算} awarded {已发放：{amount} Karma} reversed {奖励已撤回} not_eligible {不符合奖励条件} daily_cap {达到每日奖励上限} other {奖励待结算}}",
+  "diningRewardDailyCap": "每日奖励上限（-1 代表不限）",
+  "diningDailyCapValidation": "请输入 -1 至 10000 嘅整数",
+  "diningShopIdentifier": "食店编号 {id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "暂停推荐嘅食店",
+  "diningContributionsSuspended": "你嘅餐饮投稿权限已暂停",
+  "diningNoConsoleActions": "暂时冇可用嘅餐饮管理操作",
+  "diningRewardState": "{reward, select, pending_review {待审核} pending {奖励待结算} awarded {已发放：{amount} Karma} reversed {奖励已撤回} not_eligible {不符合奖励条件} daily_cap {达到每日奖励上限} pending_award {{amount, plural, =0 {奖励：待发放} other {奖励：待发放 {amount} Karma}}} pending_reversal {奖励等候撤回} disabled {奖励：未启用} other {奖励状态未知}}",
   "@diningRewardState": {
     "placeholders": {
       "reward": {

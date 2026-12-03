@@ -3764,6 +3764,48 @@
       }
     }
   },
+  "openDataTitle": "Luotopia オープンデータプラットフォーム",
+  "openDataRead": "読み取り",
+  "openDataHeaders": "リクエストヘッダー：{key} と {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "API ドキュメントを開く",
+  "openDataGovernedEdit": "編集内容を審査に提出",
+  "openDataWhuBound": "武漢大学の学生認証が連携されています。",
+  "openDataWhuRequired": "未連携でも読み取り専用キーを作成できます。dining:write を利用するには、アカウント設定で武漢大学の学生認証を連携してください。",
+  "openDataSessionRequired": "キーを管理するにはアプリでログインしてください。",
+  "openDataDiningPreset": "食堂データの読み取りと編集",
+  "openDataScopeRequired": "権限を少なくとも一つ選択してください。",
+  "openDataLimitHint": "リクエスト上限は任意です。空欄または 0 にするとアカウントの上限が適用されます。",
+  "openDataInvalidLimit": "0 以上の整数を入力してください。",
+  "openDataRotate": "キーを再発行",
+  "openDataRotateConfirm": "「{name}」を再発行しますか？ 現在のキーとシークレットはすぐに無効になります。",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "キーを再発行しました",
+  "openDataCopyCredentials": "認証情報をコピー",
+  "openDataCopyCurl": "curl コマンドをコピー",
+  "openDataLastUsed": "最終使用日：{date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "API 認証情報",
   "authApiCredentialCreate": "認証情報を作成",
   "authApiCredentialName": "名前",
@@ -3796,9 +3838,9 @@
   "authRecoveryCodesSavedConfirmation": "復旧コードを安全に保存しました。",
   "authApiCredentialEdit": "API 認証情報を編集",
   "authApiCredentialScopesHint": "スコープをカンマ区切りで入力（すべてのスコープは all）",
-  "authApiCredentialMonthlyLimitHint": "月間リクエスト上限（0 はアカウント上限を継承）",
-  "authApiCredentialMinuteLimitHint": "1 分あたりのリクエスト数（0 はアカウント上限を継承）",
-  "authApiCredentialHourLimitHint": "1 時間あたりのリクエスト数（0 はアカウント上限を継承）",
+  "authApiCredentialMonthlyLimitHint": "月間リクエスト上限",
+  "authApiCredentialMinuteLimitHint": "1 分あたりのリクエスト数",
+  "authApiCredentialHourLimitHint": "1 時間あたりのリクエスト数",
   "authApiCredentialEffectiveLimits": "有効なアカウント API 上限",
   "authApiCredentialLoadingLimits": "アカウント API 上限を読み込み中...",
   "authApiCredentialUsageMinute": "分",
@@ -3982,7 +4024,7 @@
   "authSessionsSignOutCurrentWarning": "これは現在使用中のデバイスです。サインアウトするとこのデバイスも直ちにサインアウトされます。",
   "ipLocationRegion": "地域：{region}",
   "ipLocationIsp": "回線事業者：{isp}",
-  "authApiCredentialsSubtitle": "外部アクセス用の API キーを管理",
+  "authApiCredentialsSubtitle": "オープンデータの API キーは Luotopia アプリでのみ登録できます。",
   "authChangePassword": "パスワードを変更",
   "authDeleteAccountStepVerifyTitle": "本人確認",
   "authDeleteAccountStepVerifySubtitle": "アカウントの削除には、もう一度本人確認が必要です。アカウントで有効な方法のいずれかをお使いください。",
@@ -7219,7 +7261,18 @@
       }
     }
   },
-  "diningRewardState": "{reward, select, pending_review {審査待ち} pending {報酬精算待ち} awarded {付与済み：{amount} Karma} reversed {報酬取り消し済み} not_eligible {報酬の対象外} daily_cap {1日の報酬上限に達しました} other {報酬精算待ち}}",
+  "diningRewardDailyCap": "1日の報酬上限（−1 は無制限）",
+  "diningDailyCapValidation": "−1 から 10000 までの整数を入力してください",
+  "diningShopIdentifier": "店舗番号 {id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "推薦停止中の店舗",
+  "diningContributionsSuspended": "飲食情報の投稿が停止されています",
+  "diningNoConsoleActions": "利用できる飲食管理操作はありません",
+  "diningRewardState": "{reward, select, pending_review {審査待ち} pending {報酬精算待ち} awarded {付与済み：{amount} Karma} reversed {報酬取り消し済み} not_eligible {報酬の対象外} daily_cap {1日の報酬上限に達しました} pending_award {{amount, plural, =0 {報酬付与待ち} other {報酬付与待ち：{amount} Karma}}} pending_reversal {報酬の取り消し待ち} disabled {報酬：無効} other {報酬の状態は不明です}}",
   "@diningRewardState": {
     "placeholders": {
       "reward": {

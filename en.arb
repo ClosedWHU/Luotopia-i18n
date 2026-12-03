@@ -4636,6 +4636,48 @@
       }
     }
   },
+  "openDataTitle": "Luotopia Open Data Platform",
+  "openDataRead": "Read",
+  "openDataHeaders": "Request headers: {key} and {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "Open API documentation",
+  "openDataGovernedEdit": "Submit edits for review",
+  "openDataWhuBound": "WHU student identity linked.",
+  "openDataWhuRequired": "Read-only keys are available without linking an identity. Link your WHU student identity in account settings to request dining:write.",
+  "openDataSessionRequired": "Sign in with an app session to manage keys.",
+  "openDataDiningPreset": "Dining read and edit",
+  "openDataScopeRequired": "Select at least one scope.",
+  "openDataLimitHint": "Request limits are optional. Leave a field blank or enter 0 to use the account limit.",
+  "openDataInvalidLimit": "Enter a whole number of zero or greater.",
+  "openDataRotate": "Rotate key",
+  "openDataRotateConfirm": "Rotate {name}? The current key and secret will stop working immediately.",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "Key rotated",
+  "openDataCopyCredentials": "Copy credentials",
+  "openDataCopyCurl": "Copy curl command",
+  "openDataLastUsed": "Last used {date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "API credentials",
   "authApiCredentialCreate": "Create credential",
   "authApiCredentialName": "Name",
@@ -4645,9 +4687,9 @@
   "authRecoveryCodesSavedConfirmation": "I have safely saved these recovery codes.",
   "authApiCredentialEdit": "Edit API credential",
   "authApiCredentialScopesHint": "Scopes, comma separated (all for all scopes)",
-  "authApiCredentialMonthlyLimitHint": "Monthly request limit (0 inherits account limit)",
-  "authApiCredentialMinuteLimitHint": "Requests per minute (0 inherits account limit)",
-  "authApiCredentialHourLimitHint": "Requests per hour (0 inherits account limit)",
+  "authApiCredentialMonthlyLimitHint": "Monthly request limit",
+  "authApiCredentialMinuteLimitHint": "Requests per minute",
+  "authApiCredentialHourLimitHint": "Requests per hour",
   "authApiCredentialEffectiveLimits": "Effective account API limits",
   "authApiCredentialLoadingLimits": "Loading account API limits...",
   "authApiCredentialUsageMinute": "Minute",
@@ -4860,7 +4902,7 @@
       }
     }
   },
-  "authApiCredentialsSubtitle": "Manage API keys for external access",
+  "authApiCredentialsSubtitle": "Register Open Data Platform API keys exclusively in the Luotopia app.",
   "authChangePassword": "Change password",
   "authDeleteAccountStepVerifyTitle": "Verify your identity",
   "authDeleteAccountStepVerifySubtitle": "Deleting your account requires one more verification. Use any method enabled on your account.",
@@ -8597,7 +8639,18 @@
   "diningReviewNote": "Review note: {note}",
   "diningContributionKind": "{kind, select, create_spot {Add venue} update_spot {Correct venue} create_building {Add building} update_building {Correct building} create_floor {Add floor} update_floor {Correct floor} create_menu_group {Add menu group} update_menu_group {Correct menu group} create_menu_item {Add dish} update_menu_item {Correct dish} create_menu_batch {Batch add} business_hours {Business hours} schedule_exceptions {Schedule exception} floor_plan {Indoor map} other {Contribution}}",
   "diningReviewState": "{status, select, pending {Awaiting review} approved {Accepted} rejected {Rejected} cancelled {Cancelled} revoked {Acceptance revoked} other {Unknown review status}}",
-  "diningRewardState": "{reward, select, pending_review {Awaiting review} pending {Reward pending} awarded {Credited: {amount} Karma} reversed {Reward reversed} not_eligible {Not eligible for a reward} daily_cap {Daily reward limit reached} other {Reward pending}}",
+  "diningRewardDailyCap": "Daily reward limit (−1 for unlimited)",
+  "diningDailyCapValidation": "Enter an integer from −1 to 10000",
+  "diningShopIdentifier": "Shop #{id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "Paused shops",
+  "diningContributionsSuspended": "Your dining contributions are suspended",
+  "diningNoConsoleActions": "No dining administration actions are available",
+  "diningRewardState": "{reward, select, pending_review {Awaiting review} pending {Reward pending} awarded {Credited: {amount} Karma} reversed {Reward reversed} not_eligible {Not eligible for a reward} daily_cap {Daily reward limit reached} pending_award {{amount, plural, =0 {Reward pending} other {Reward pending: {amount} Karma}}} pending_reversal {Reward reversal pending} disabled {Reward: disabled} other {Reward status unavailable}}",
   "@diningReviewNote": {
     "placeholders": {
       "note": {

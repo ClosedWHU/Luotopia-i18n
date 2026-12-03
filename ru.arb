@@ -3437,6 +3437,48 @@
       }
     }
   },
+  "openDataTitle": "Платформа открытых данных Luotopia",
+  "openDataRead": "Чтение",
+  "openDataHeaders": "Заголовки запроса: {key} и {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "Открыть документацию API",
+  "openDataGovernedEdit": "Отправка правок на проверку",
+  "openDataWhuBound": "Статус студента WHU подтверждён.",
+  "openDataWhuRequired": "Ключи для чтения доступны без привязки. Для доступа dining:write привяжите учётную запись студента WHU в настройках аккаунта.",
+  "openDataSessionRequired": "Войдите в приложение для управления ключами.",
+  "openDataDiningPreset": "Чтение и правка данных о питании",
+  "openDataScopeRequired": "Выберите хотя бы одно разрешение.",
+  "openDataLimitHint": "Лимиты необязательны. Оставьте поле пустым или введите 0, чтобы использовать лимит аккаунта.",
+  "openDataInvalidLimit": "Введите целое число не меньше нуля.",
+  "openDataRotate": "Заменить ключ",
+  "openDataRotateConfirm": "Заменить ключ «{name}»? Текущие ключ и секрет сразу перестанут работать.",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "Ключ заменён",
+  "openDataCopyCredentials": "Скопировать данные доступа",
+  "openDataCopyCurl": "Скопировать команду curl",
+  "openDataLastUsed": "Последнее использование: {date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "Учётные данные API",
   "authApiCredentialCreate": "Создать учётные данные",
   "authApiCredentialName": "Название",
@@ -3469,9 +3511,9 @@
   "authRecoveryCodesSavedConfirmation": "Я надежно сохранил(а) эти коды восстановления.",
   "authApiCredentialEdit": "Изменить учетные данные API",
   "authApiCredentialScopesHint": "Области действия через запятую (all для всех областей)",
-  "authApiCredentialMonthlyLimitHint": "Месячный лимит запросов (0 наследует лимит учетной записи)",
-  "authApiCredentialMinuteLimitHint": "Запросов в минуту (0 наследует лимит учетной записи)",
-  "authApiCredentialHourLimitHint": "Запросов в час (0 наследует лимит учетной записи)",
+  "authApiCredentialMonthlyLimitHint": "Месячный лимит запросов",
+  "authApiCredentialMinuteLimitHint": "Запросов в минуту",
+  "authApiCredentialHourLimitHint": "Запросов в час",
   "authApiCredentialEffectiveLimits": "Действующие лимиты API учетной записи",
   "authApiCredentialLoadingLimits": "Загрузка лимитов API учетной записи...",
   "authApiCredentialUsageMinute": "Минута",
@@ -3655,7 +3697,7 @@
   "authSessionsSignOutCurrentWarning": "Это ваше текущее устройство. Выход немедленно завершит этот сеанс, и вам потребуется войти снова.",
   "ipLocationRegion": "Регион: {region}",
   "ipLocationIsp": "Оператор: {isp}",
-  "authApiCredentialsSubtitle": "Управляйте ключами API для внешнего доступа",
+  "authApiCredentialsSubtitle": "Ключи API платформы открытых данных можно зарегистрировать только в приложении Luotopia.",
   "authChangePassword": "Изменить пароль",
   "authDeleteAccountStepVerifyTitle": "Подтвердите личность",
   "authDeleteAccountStepVerifySubtitle": "Для удаления аккаунта нужна ещё одна проверка. Используйте любой включённый в аккаунте способ.",
@@ -7195,7 +7237,18 @@
       }
     }
   },
-  "diningRewardState": "{reward, select, pending_review {На рассмотрении} pending {Ожидание начисления} awarded {Начислено: {amount} Karma} reversed {Вознаграждение отозвано} not_eligible {Не соответствует условиям вознаграждения} daily_cap {Достигнут дневной лимит вознаграждений} other {Ожидание начисления}}",
+  "diningRewardDailyCap": "Дневной лимит наград (−1 — без ограничений)",
+  "diningDailyCapValidation": "Введите целое число от −1 до 10000",
+  "diningShopIdentifier": "Заведение № {id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "Заведения со снятой рекомендацией",
+  "diningContributionsSuspended": "Ваше право добавлять сведения о питании приостановлено",
+  "diningNoConsoleActions": "Нет доступных действий для управления питанием",
+  "diningRewardState": "{reward, select, pending_review {На рассмотрении} pending {Ожидание начисления} awarded {Начислено: {amount} Karma} reversed {Вознаграждение отозвано} not_eligible {Не соответствует условиям вознаграждения} daily_cap {Достигнут дневной лимит вознаграждений} pending_award {{amount, plural, =0 {Награда ожидает начисления} other {Награда ожидает начисления: {amount} Karma}}} pending_reversal {Ожидается отзыв награды} disabled {Награда: отключена} other {Статус награды недоступен}}",
   "@diningRewardState": {
     "placeholders": {
       "reward": {

@@ -3422,6 +3422,48 @@
       }
     }
   },
+  "openDataTitle": "珞珈開放數據平台",
+  "openDataRead": "讀取",
+  "openDataHeaders": "請求標頭：{key} 同 {secret}",
+  "@openDataHeaders": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataDocs": "睇 API 文件",
+  "openDataGovernedEdit": "提交修改，審核後生效",
+  "openDataWhuBound": "已綁定武大學生身份。",
+  "openDataWhuRequired": "未綁定都可以建立唯讀金鑰。要用 dining:write，請喺帳號設定綁好武大學生身份。",
+  "openDataSessionRequired": "請喺 App 登入先可以管理金鑰。",
+  "openDataDiningPreset": "今日食乜讀寫",
+  "openDataScopeRequired": "請最少揀一項權限。",
+  "openDataLimitHint": "請求上限可以唔填。留空或者填 0 就會用返帳號上限。",
+  "openDataInvalidLimit": "請輸入零或正整數。",
+  "openDataRotate": "更換金鑰",
+  "openDataRotateConfirm": "要換「{name}」嘅金鑰？而家嘅 Key 同 Secret 會即刻失效。",
+  "@openDataRotateConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openDataRotated": "金鑰已更換",
+  "openDataCopyCredentials": "複製憑證",
+  "openDataCopyCurl": "複製 curl 指令",
+  "openDataLastUsed": "上次用喺 {date}",
+  "@openDataLastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "authApiCredentialsTitle": "API 憑證",
   "authApiCredentialCreate": "建立憑證",
   "authApiCredentialName": "名稱",
@@ -3446,9 +3488,9 @@
   "authRecoveryCodesSavedConfirmation": "我已經安全噉儲存咗呢啲復原碼。",
   "authApiCredentialEdit": "編輯 API 憑證",
   "authApiCredentialScopesHint": "權限範圍用逗號分隔（all 代表全部範圍）",
-  "authApiCredentialMonthlyLimitHint": "每月請求上限（0 即係沿用帳戶上限）",
-  "authApiCredentialMinuteLimitHint": "每分鐘請求數（0 即係沿用帳戶上限）",
-  "authApiCredentialHourLimitHint": "每小時請求數（0 即係沿用帳戶上限）",
+  "authApiCredentialMonthlyLimitHint": "每月請求上限",
+  "authApiCredentialMinuteLimitHint": "每分鐘請求數",
+  "authApiCredentialHourLimitHint": "每小時請求數",
   "authApiCredentialEffectiveLimits": "生效嘅帳戶 API 限制",
   "authApiCredentialLoadingLimits": "載入緊帳戶 API 限制...",
   "authApiCredentialUsageMinute": "分鐘",
@@ -3632,7 +3674,7 @@
   "authSessionsSignOutCurrentWarning": "呢部係你依家用緊嘅裝置，登出之後本機會即刻登出，要重新登入。",
   "ipLocationRegion": "地區：{region}",
   "ipLocationIsp": "電訊商：{isp}",
-  "authApiCredentialsSubtitle": "管理外部存取用嘅 API 密鑰",
+  "authApiCredentialsSubtitle": "開放數據平台嘅 API 金鑰只可以喺珞珈 App 註冊。",
   "authChangePassword": "更改密碼",
   "authDeleteAccountStepVerifyTitle": "驗證你嘅身分",
   "authDeleteAccountStepVerifySubtitle": "刪除帳戶之前要再驗證一次身分，用帳戶已經開啟嘅任意方式就得。",
@@ -7213,7 +7255,18 @@
       }
     }
   },
-  "diningRewardState": "{reward, select, pending_review {待審核} pending {獎勵待結算} awarded {已發放：{amount} Karma} reversed {獎勵已撤回} not_eligible {不符合獎勵條件} daily_cap {達到每日獎勵上限} other {獎勵待結算}}",
+  "diningRewardDailyCap": "每日獎勵上限（-1 代表不限）",
+  "diningDailyCapValidation": "請輸入 -1 至 10000 嘅整數",
+  "diningShopIdentifier": "食店編號 {id}",
+  "@diningShopIdentifier": {
+    "placeholders": {
+      "id": {"type": "int"}
+    }
+  },
+  "diningSpotBans": "暫停推薦嘅食店",
+  "diningContributionsSuspended": "你嘅餐飲投稿權限已暫停",
+  "diningNoConsoleActions": "暫時冇可用嘅餐飲管理操作",
+  "diningRewardState": "{reward, select, pending_review {待審核} pending {獎勵待結算} awarded {已發放：{amount} Karma} reversed {獎勵已撤回} not_eligible {不符合獎勵條件} daily_cap {達到每日獎勵上限} pending_award {{amount, plural, =0 {獎勵：待發放} other {獎勵：待發放 {amount} Karma}}} pending_reversal {獎勵等候撤回} disabled {獎勵：未啓用} other {獎勵狀態未知}}",
   "@diningRewardState": {
     "placeholders": {
       "reward": {
