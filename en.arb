@@ -11409,6 +11409,12 @@
   "diningTypeCanteen": "Canteen",
   "diningTypeCafe": "Coffee shop",
   "diningTypeSnack": "Snacks",
+  "diningTypeMilkTea": "Milk tea",
+  "diningTypeRetailSnack": "Packaged snacks",
+  "diningTypeDessert": "Desserts & baked goods",
+  "diningShopType": "Shop type",
+  "diningRandomShopTypesReset": "Restore defaults",
+  "diningRandomShopTypesRequired": "Select at least one shop type.",
   "diningAiEmptySource": "Provide menu text or photos first",
   "diningAiNoDraft": "AI returned no menu draft",
   "diningAiChoosePhoto": "Take or choose a photo first",
@@ -12236,5 +12242,15 @@
   },
   "diningReportReasonLabel": "Report reason",
   "diningReportDetailsLabel": "Additional details",
-  "diningSubmissionEmptyContent": "No structured fields"
+  "diningSubmissionEmptyContent": "No structured fields",
+  "diningDeleteShop": "Delete shop",
+  "diningDeleteShopTitle": "Delete {name}",
+  "@diningDeleteShopTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "diningDeleteShopConfirm": "Deleting this shop removes it from the map and recommendations. Continue?"
 }
