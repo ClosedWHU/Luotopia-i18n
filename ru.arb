@@ -1939,27 +1939,37 @@
   "hotUpdateAssetCurrent": "В кэше v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "Не кэшировано",
   "hotUpdateAssetRemote": "Удалённая v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256: {checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "{count} шкал · манифест v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "Ещё не синхронизировано",
@@ -7242,7 +7252,9 @@
   "diningShopIdentifier": "Заведение № {id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "Заведения со снятой рекомендацией",
@@ -9048,7 +9060,8 @@
   "campusSectionNetwork": "Сеть и новости",
   "campusSectionUngrouped": "Без группы",
   "campusSectionHidden": "Скрытые",
-  "campusSectionHide": "Скрыть раздел",   "campusSectionShow": "Показать раздел",
+  "campusSectionHide": "Скрыть раздел",
+  "campusSectionShow": "Показать раздел",
   "campusSectionAdd": "Новая группа",
   "campusSectionDefaultName": "Новая группа",
   "campusSectionDropHere": "Перетащите приложения сюда",
@@ -9520,5 +9533,32 @@
   "tongchuangConflictExam": "В день дежурства экзамен · {detail}",
   "tongchuangConflictBusy": "Занятий в день дежурства: {detail}",
   "tongchuangMembers": "Участники и заявки",
-  "tongchuangNoDuties": "Дежурств пока нет. Добавьте первое."
+  "tongchuangNoDuties": "Дежурств пока нет. Добавьте первое.",
+  "cardTransactionsIncome": "Доходы",
+  "cardTransactionsExpense": "Расходы",
+  "cardTransactionsNet": "Чистый итог",
+  "cardTransactionsItemCount": "{count} оп.",
+  "cardTransactionsOverview": "Сводка данных",
+  "cardTransactionsScopeMonth": "Месяц",
+  "cardTransactionsScopeSemester": "Семестр",
+  "cardTransactionsScopeYear": "Год",
+  "cardTransactionsScopeAll": "Всего",
+  "cardTransactionsOverviewLoading": "Загрузка {period}…",
+  "cardTransactionsOverviewLoadedCount": "Загружено операций: {count}",
+  "cardTransactionsOverviewEmpty": "Пока нет операций для расчёта статистики.",
+  "cardTransactionsOverviewAllTime": "Общая сводка",
+  "cardTransactionsAvgDailyExpense": "В среднем за день",
+  "cardTransactionsActiveDays": "Дней трат: {days}",
+  "cardTransactionsTotalDiscount": "Сумма скидок",
+  "cardTransactionsTrendTitle": "Динамика расходов",
+  "cardTransactionsTopTypesTitle": "Расходы по типам",
+  "cardTransactionsTopMerchantsTitle": "Частые места",
+  "cardTransactionsLargestExpense": "Крупнейшая трата",
+  "cardTransactionsIncompleteNotice": "За {count} дн. записи могли быть ограничены сервером.",
+  "cardTransactionsMonthLabel": "{month}.{year}",
+  "cardTransactionsShortMonthLabel": "{month} мес.",
+  "cardTransactionsYearLabel": "{year} г.",
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} сем. {term}",
+  "cardTransactionsWeekLabel": "Нед. {week}",
+  "cardTransactionsUnknownType": "Прочая операция"
 }

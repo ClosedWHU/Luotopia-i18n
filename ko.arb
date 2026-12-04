@@ -2016,27 +2016,37 @@
   "hotUpdateAssetCurrent": "캐시됨 v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "캐시되지 않음",
   "hotUpdateAssetRemote": "원격 v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256: {checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "척도 {count}개 · 매니페스트 v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "아직 동기화되지 않음",
@@ -7273,7 +7283,9 @@
   "diningShopIdentifier": "매장 번호 {id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "추천 중단 매장",
@@ -9079,7 +9091,8 @@
   "campusSectionNetwork": "네트워크·소식",
   "campusSectionUngrouped": "미분류",
   "campusSectionHidden": "숨김",
-  "campusSectionHide": "섹션 숨기기",   "campusSectionShow": "섹션 표시하기",
+  "campusSectionHide": "섹션 숨기기",
+  "campusSectionShow": "섹션 표시하기",
   "campusSectionAdd": "그룹 추가",
   "campusSectionDefaultName": "새 그룹",
   "campusSectionDropHere": "여기로 앱을 끌어다 놓으세요",
@@ -9551,5 +9564,32 @@
   "tongchuangConflictExam": "당번일에 시험이 있어요 · {detail}",
   "tongchuangConflictBusy": "당번일에 수업 {detail}개",
   "tongchuangMembers": "멤버 및 가입 요청",
-  "tongchuangNoDuties": "첫 당번을 추가해 보세요."
+  "tongchuangNoDuties": "첫 당번을 추가해 보세요.",
+  "cardTransactionsIncome": "수입",
+  "cardTransactionsExpense": "지출",
+  "cardTransactionsNet": "순수지",
+  "cardTransactionsItemCount": "{count}건",
+  "cardTransactionsOverview": "데이터 요약",
+  "cardTransactionsScopeMonth": "월",
+  "cardTransactionsScopeSemester": "학기",
+  "cardTransactionsScopeYear": "연",
+  "cardTransactionsScopeAll": "전체",
+  "cardTransactionsOverviewLoading": "{period} 불러오는 중…",
+  "cardTransactionsOverviewLoadedCount": "{count}건의 내역 불러옴",
+  "cardTransactionsOverviewEmpty": "집계할 거래 내역이 아직 없습니다.",
+  "cardTransactionsOverviewAllTime": "전체 기간 요약",
+  "cardTransactionsAvgDailyExpense": "일평균 지출",
+  "cardTransactionsActiveDays": "지출 {days}일",
+  "cardTransactionsTotalDiscount": "누적 할인",
+  "cardTransactionsTrendTitle": "지출 추이",
+  "cardTransactionsTopTypesTitle": "유형별 지출",
+  "cardTransactionsTopMerchantsTitle": "자주 이용한 곳",
+  "cardTransactionsLargestExpense": "최대 단일 지출",
+  "cardTransactionsIncompleteNotice": "{count}일 분량의 내역은 시스템 한도로 일부 생략되었을 수 있습니다.",
+  "cardTransactionsMonthLabel": "{year}년 {month}월",
+  "cardTransactionsShortMonthLabel": "{month}월",
+  "cardTransactionsYearLabel": "{year}년",
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} {term}학기",
+  "cardTransactionsWeekLabel": "{week}주차",
+  "cardTransactionsUnknownType": "기타 거래"
 }

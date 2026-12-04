@@ -3654,27 +3654,37 @@
   "hotUpdateAssetCurrent": "本地缓存 v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "尚未缓存",
   "hotUpdateAssetRemote": "远端 v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256：{checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "{count} 个量表 · 清单 v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "尚未同步",
@@ -7511,7 +7521,9 @@
   "diningShopIdentifier": "店铺编号 {id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "暂停推荐的店铺",
@@ -9276,7 +9288,8 @@
   "campusSectionNetwork": "网络与资讯",
   "campusSectionUngrouped": "未分组",
   "campusSectionHidden": "已隐藏",
-  "campusSectionHide": "隐藏分区",   "campusSectionShow": "显示分区",
+  "campusSectionHide": "隐藏分区",
+  "campusSectionShow": "显示分区",
   "campusSectionAdd": "新建分组",
   "campusSectionDefaultName": "新分组",
   "campusSectionDropHere": "把应用拖到这里",
@@ -9543,8 +9556,12 @@
   "fitnessTimeValue": "{minutes}分{seconds}秒",
   "@fitnessTimeValue": {
     "placeholders": {
-      "minutes": {"type": "int"},
-      "seconds": {"type": "int"}
+      "minutes": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
     }
   },
   "fitnessMinuteUnit": "分",
@@ -9792,5 +9809,32 @@
   "tongchuangConflictExam": "值日当天有考试 · {detail}",
   "tongchuangConflictBusy": "值日当天有 {detail} 节课",
   "tongchuangMembers": "成员与入圈审批",
-  "tongchuangNoDuties": "还没有轮值，可以添加第一项。"
+  "tongchuangNoDuties": "还没有轮值，可以添加第一项。",
+  "cardTransactionsIncome": "收入",
+  "cardTransactionsExpense": "支出",
+  "cardTransactionsNet": "净收支",
+  "cardTransactionsItemCount": "{count} 笔",
+  "cardTransactionsOverview": "数据总览",
+  "cardTransactionsScopeMonth": "月",
+  "cardTransactionsScopeSemester": "学期",
+  "cardTransactionsScopeYear": "年",
+  "cardTransactionsScopeAll": "总览",
+  "cardTransactionsOverviewLoading": "正在读取 {period}…",
+  "cardTransactionsOverviewLoadedCount": "已读取 {count} 笔流水",
+  "cardTransactionsOverviewEmpty": "暂无可统计的账单流水。",
+  "cardTransactionsOverviewAllTime": "全部流水总览",
+  "cardTransactionsAvgDailyExpense": "日均支出",
+  "cardTransactionsActiveDays": "消费 {days} 天",
+  "cardTransactionsTotalDiscount": "累计优惠",
+  "cardTransactionsTrendTitle": "支出趋势",
+  "cardTransactionsTopTypesTitle": "消费类型分布",
+  "cardTransactionsTopMerchantsTitle": "高频消费地点",
+  "cardTransactionsLargestExpense": "单笔最高支出",
+  "cardTransactionsIncompleteNotice": "有 {count} 天记录可能受系统条数上限截断。",
+  "cardTransactionsMonthLabel": "{year}年{month}月",
+  "cardTransactionsShortMonthLabel": "{month}月",
+  "cardTransactionsYearLabel": "{year}年",
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} 第{term}学期",
+  "cardTransactionsWeekLabel": "第{week}周",
+  "cardTransactionsUnknownType": "其他交易"
 }

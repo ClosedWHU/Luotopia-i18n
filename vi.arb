@@ -2076,27 +2076,37 @@
   "hotUpdateAssetCurrent": "Đã lưu đệm v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "Chưa lưu đệm",
   "hotUpdateAssetRemote": "Từ xa v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256: {checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "{count} thang đo · bản kê khai v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "Chưa đồng bộ",
@@ -7256,7 +7266,9 @@
   "diningShopIdentifier": "Quán số {id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "Quán tạm ngừng đề xuất",
@@ -9062,7 +9074,8 @@
   "campusSectionNetwork": "Mạng & tin tức",
   "campusSectionUngrouped": "Chưa phân nhóm",
   "campusSectionHidden": "Đã ẩn",
-  "campusSectionHide": "Ẩn nhóm",   "campusSectionShow": "Hiện nhóm",
+  "campusSectionHide": "Ẩn nhóm",
+  "campusSectionShow": "Hiện nhóm",
   "campusSectionAdd": "Thêm nhóm",
   "campusSectionDefaultName": "Nhóm mới",
   "campusSectionDropHere": "Thả ứng dụng vào đây",
@@ -9534,5 +9547,32 @@
   "tongchuangConflictExam": "Có thi vào ngày trực · {detail}",
   "tongchuangConflictBusy": "Có {detail} buổi học vào ngày trực",
   "tongchuangMembers": "Thành viên và yêu cầu tham gia",
-  "tongchuangNoDuties": "Chưa có ca trực. Hãy thêm ca đầu tiên."
+  "tongchuangNoDuties": "Chưa có ca trực. Hãy thêm ca đầu tiên.",
+  "cardTransactionsIncome": "Thu nhập",
+  "cardTransactionsExpense": "Chi tiêu",
+  "cardTransactionsNet": "Chênh lệch ròng",
+  "cardTransactionsItemCount": "{count} giao dịch",
+  "cardTransactionsOverview": "Tổng quan dữ liệu",
+  "cardTransactionsScopeMonth": "Tháng",
+  "cardTransactionsScopeSemester": "Học kỳ",
+  "cardTransactionsScopeYear": "Năm",
+  "cardTransactionsScopeAll": "Tổng quan",
+  "cardTransactionsOverviewLoading": "Đang đọc {period}…",
+  "cardTransactionsOverviewLoadedCount": "Đã đọc {count} giao dịch",
+  "cardTransactionsOverviewEmpty": "Chưa có giao dịch nào để thống kê.",
+  "cardTransactionsOverviewAllTime": "Tổng quan toàn thời gian",
+  "cardTransactionsAvgDailyExpense": "Chi TB mỗi ngày",
+  "cardTransactionsActiveDays": "{days} ngày chi tiêu",
+  "cardTransactionsTotalDiscount": "Tổng ưu đãi",
+  "cardTransactionsTrendTitle": "Xu hướng chi tiêu",
+  "cardTransactionsTopTypesTitle": "Phân bổ theo loại",
+  "cardTransactionsTopMerchantsTitle": "Địa điểm chi nhiều",
+  "cardTransactionsLargestExpense": "Khoản chi lớn nhất",
+  "cardTransactionsIncompleteNotice": "Có {count} ngày có thể bị cắt bớt do giới hạn hệ thống.",
+  "cardTransactionsMonthLabel": "Th{month}/{year}",
+  "cardTransactionsShortMonthLabel": "Th{month}",
+  "cardTransactionsYearLabel": "Năm {year}",
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} Kỳ {term}",
+  "cardTransactionsWeekLabel": "Tuần {week}",
+  "cardTransactionsUnknownType": "Giao dịch khác"
 }

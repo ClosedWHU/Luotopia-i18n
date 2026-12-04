@@ -1960,27 +1960,37 @@
   "hotUpdateAssetCurrent": "Em cache v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "Não está em cache",
   "hotUpdateAssetRemote": "Remoto v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256: {checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "{count} escalas · manifesto v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "Ainda não sincronizada",
@@ -7207,7 +7217,9 @@
   "diningShopIdentifier": "Estabelecimento n.º {id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "Estabelecimentos suspensos",
@@ -9013,7 +9025,8 @@
   "campusSectionNetwork": "Rede e notícias",
   "campusSectionUngrouped": "Sem grupo",
   "campusSectionHidden": "Ocultos",
-  "campusSectionHide": "Ocultar a seção",   "campusSectionShow": "Mostrar a seção",
+  "campusSectionHide": "Ocultar a seção",
+  "campusSectionShow": "Mostrar a seção",
   "campusSectionAdd": "Nova seção",
   "campusSectionDefaultName": "Nova seção",
   "campusSectionDropHere": "Solte apps aqui",
@@ -9485,5 +9498,32 @@
   "tongchuangConflictExam": "Prova no dia do turno · {detail}",
   "tongchuangConflictBusy": "{detail} aulas no dia do turno",
   "tongchuangMembers": "Membros e solicitações",
-  "tongchuangNoDuties": "Ainda não há tarefas. Adicione a primeira."
+  "tongchuangNoDuties": "Ainda não há tarefas. Adicione a primeira.",
+  "cardTransactionsIncome": "Entradas",
+  "cardTransactionsExpense": "Despesas",
+  "cardTransactionsNet": "Saldo líquido",
+  "cardTransactionsItemCount": "{count} lançamentos",
+  "cardTransactionsOverview": "Resumo geral",
+  "cardTransactionsScopeMonth": "Mês",
+  "cardTransactionsScopeSemester": "Semestre",
+  "cardTransactionsScopeYear": "Ano",
+  "cardTransactionsScopeAll": "Geral",
+  "cardTransactionsOverviewLoading": "Lendo {period}…",
+  "cardTransactionsOverviewLoadedCount": "{count} lançamentos carregados",
+  "cardTransactionsOverviewEmpty": "Ainda não há lançamentos para gerar estatísticas.",
+  "cardTransactionsOverviewAllTime": "Resumo histórico",
+  "cardTransactionsAvgDailyExpense": "Média diária",
+  "cardTransactionsActiveDays": "{days} dias com gasto",
+  "cardTransactionsTotalDiscount": "Descontos totais",
+  "cardTransactionsTrendTitle": "Tendência de despesas",
+  "cardTransactionsTopTypesTitle": "Despesas por tipo",
+  "cardTransactionsTopMerchantsTitle": "Locais mais frequentes",
+  "cardTransactionsLargestExpense": "Maior gasto único",
+  "cardTransactionsIncompleteNotice": "{count} dia(s) podem ter sido truncados pelo sistema.",
+  "cardTransactionsMonthLabel": "{month}/{year}",
+  "cardTransactionsShortMonthLabel": "Mês {month}",
+  "cardTransactionsYearLabel": "Ano {year}",
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} Sem. {term}",
+  "cardTransactionsWeekLabel": "Sem. {week}",
+  "cardTransactionsUnknownType": "Outra transação"
 }

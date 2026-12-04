@@ -75,15 +75,36 @@
   "messagesHandleTodo": "Handle to-do",
   "messagesTodoReadHint": "To-dos show workflow status. Opening them or marking notices as read does not complete them.",
   "messagesTodoStatus": "{status, select, 0 {Pending} 2 {Handled} 3 {Terminated} 4 {Changed} other {To-do}}",
-  "@messagesTodoStatus": {"placeholders": {"status": {"type": "String"}}},
+  "@messagesTodoStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
   "messagesTaskConfirmNotice": "Submit this confirmation to the service hall?",
   "messagesWorkflowError": "{failure, select, requiresWeb {This step requires the full form or additional workflow choices. Continue on the official website.} unauthenticated {The service hall session expired. Open the website to sign in again.} rejected {The service hall rejected this action. Refresh to check the current task.} uncertain {The submission result could not be confirmed. Refresh or open the website to check before submitting again.} other {Could not load the service hall task. Please retry or open the website.}}",
-  "@messagesWorkflowError": {"placeholders": {"failure": {"type": "String"}}},
+  "@messagesWorkflowError": {
+    "placeholders": {
+      "failure": {
+        "type": "String"
+      }
+    }
+  },
   "demoModelToolInstructions": "Use an exposed tool name and JSON arguments.",
   "demoModelTools": "Exposed demo tools:",
   "demoModelToolResult": "Demo tool result:",
   "demoModelOverview": "This is the local demonstration model. There are {posts} posts and {bookings} library booking records.\n\nImport a timetable or reserve a seat from Campus, and publish posts or comments in the Forum. Changes persist on this device.\n\nThis local model does not provide general-purpose AI answers. /tool <name> <JSON> exercises the normal tool and confirmation flow.",
-  "@demoModelOverview": {"placeholders": {"posts": {"type": "int"}, "bookings": {"type": "int"}}},
+  "@demoModelOverview": {
+    "placeholders": {
+      "posts": {
+        "type": "int"
+      },
+      "bookings": {
+        "type": "int"
+      }
+    }
+  },
   "demoAccounts": "Demo accounts",
   "demoStudent": "Demo Student",
   "demoStudentProfile": "School of Computer Science\nComputer Science and Technology",
@@ -128,11 +149,29 @@
   "demoFetchImport": "Fetch and import",
   "demoCourseName": "Demo courses",
   "demoTerm": "{year} · Demo",
-  "@demoTerm": {"placeholders": {"year": {"type": "int"}}},
+  "@demoTerm": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
   "demoStatus": "{status, select, all {All} favorite {Favorites} available {Available} inbox {Inbox} sent {Sent} trash {Trash} reserved {Reserved} cancelled {Cancelled} completed {Completed} unpaid {Unpaid} paid {Paid} running {In use} submitted {Submitted} connected {Connected} disconnected {Disconnected} renewed {Renewed} other {Unknown status}}",
-  "@demoStatus": {"placeholders": {"status": {"type": "String"}}},
+  "@demoStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
   "demoServiceError": "{error, select, readOnly {This demo service is read-only.} titleRequired {Please enter a title.} invalidAmount {Amount must be between 0 and 1000 CNY.} futureTime {Choose a future time.} overlap {This time overlaps an existing demo reservation.} cannotCancel {This record can no longer be cancelled.} alreadyProcessed {This order has already been processed.} paymentRequired {Complete the demo payment first.} other {The demo action could not be completed. Please retry.}}",
-  "@demoServiceError": {"placeholders": {"error": {"type": "String"}}},
+  "@demoServiceError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "demoUseFixedAccount": "This is the demo environment. Use demo@whu.sb and the demo password, or exit the demo to use a personal account.",
   "demoIncorrectPassword": "Incorrect demo password.",
   "demoSessionSaveFailed": "Could not save the demo session. Please retry.",
@@ -1029,7 +1068,16 @@
   "importReviewLocation": "Classroom",
   "importReviewTime": "Time",
   "importReviewSelected": "{selected}/{total} selected",
-  "@importReviewSelected": {"placeholders": {"selected": {"type": "int"}, "total": {"type": "int"}}},
+  "@importReviewSelected": {
+    "placeholders": {
+      "selected": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "courseImportRunning": "Importing courses…",
   "courseImportRunningProgress": "Importing courses {done}/{total}",
   "@courseImportRunningProgress": {
@@ -1534,14 +1582,22 @@
   "settingsContributorsCommits": "{count} commits",
   "@settingsContributorsCommits": {
     "placeholders": {
-      "count": { "type": "int" }
+      "count": {
+        "type": "int"
+      }
     }
   },
   "settingsContributorsError": "The contributor list is temporarily unavailable.",
   "settingsContributorsEmpty": "No records yet.",
   "settingsContributorsAdded": "Retained code",
   "settingsContributorsLines": "{count} SLOC",
-  "@settingsContributorsLines": {"placeholders": {"count": {"type": "String"}}},
+  "@settingsContributorsLines": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "settingsContributorsCanceledAdded": "Added then removed",
   "settingsContributorsCanceledDeleted": "Removed code",
   "settingsAboutDevTeam": "Development Team",
@@ -4244,27 +4300,37 @@
   "hotUpdateAssetCurrent": "Cached v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "Not cached",
   "hotUpdateAssetRemote": "Remote v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256: {checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "{count} scales · manifest v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "Not synced yet",
@@ -8644,7 +8710,9 @@
   "diningShopIdentifier": "Shop #{id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "Paused shops",
@@ -10443,7 +10511,13 @@
   "campusNewsFailedBanner": "{count} columns have not updated. Tap to view and refresh.",
   "campusNewsFailedColumns": "Columns awaiting an update",
   "campusNewsAllUpdated": "No columns have failed to update.",
-  "@campusNewsFailedBanner": {"placeholders": {"count": {"type": "int"}}},
+  "@campusNewsFailedBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "campusNewsFetchFailed": "Some columns could not refresh. Open their pages to extract news. Previous news is retained.",
   "cgSelectCourses": "Select visible courses",
   "cgHiddenCourses": "All courses are hidden. Use the selection button to show courses.",
@@ -10858,7 +10932,13 @@
   "washingUsageHint": "Machine availability may change before you arrive. Check the machine and load your laundry before ordering.",
   "washingMachineTotal": "Machines",
   "washingMachines": "Machine status",
-  "@washingDirectoryUpdated": {"placeholders": {"time": {"type": "String"}}},
+  "@washingDirectoryUpdated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
   "washingAccountTitle": "Laundry account",
   "washingAccountConfigured": "Laundry credentials imported",
   "washingAccountNote": "Laundry accounts are managed independently. The app attempts renewal while in the foreground; import again if the session expires. No WeChat login is performed here.",
@@ -10927,7 +11007,7 @@
   "scoreCloudSummary": "{students} student IDs · {items} grades · {size} KiB",
   "scoreCloudTooLarge": "The grade backup exceeds 512 KiB; clear some cached terms and retry.",
   "scoreCloudRestored": "Local grade caches updated.",
-"@credentialCenterHintPrefix": {
+  "@credentialCenterHintPrefix": {
     "placeholders": {
       "hint": {
         "type": "String"
@@ -10975,7 +11055,7 @@
   "credentialCenterNewPassword": "New master password",
   "credentialCenterConfirmNewPassword": "Confirm new master password",
   "credentialCenterPasswordChanged": "Master password updated.",
-"@agendaCloudSummary": {
+  "@agendaCloudSummary": {
     "placeholders": {
       "count": {
         "type": "int"
@@ -11003,9 +11083,9 @@
   "widget_water_cancelling": "Cancelling…",
   "@widget_water_expires": {
     "placeholders": {
-        "time": {
-          "type": "String"
-        }
+      "time": {
+        "type": "String"
+      }
     }
   },
   "cardTransactionsTitle": "Transactions",
@@ -11131,7 +11211,8 @@
   "campusSectionNetwork": "Network & News",
   "campusSectionUngrouped": "Ungrouped",
   "campusSectionHidden": "Hidden",
-  "campusSectionHide": "Hide section",   "campusSectionShow": "Show section",
+  "campusSectionHide": "Hide section",
+  "campusSectionShow": "Show section",
   "campusSectionAdd": "New section",
   "campusSectionDefaultName": "New section",
   "campusSectionDropHere": "Drop apps here",
@@ -11406,12 +11487,12 @@
   "diningRewardUnknown": "Reward status unavailable",
   "diningModerationState": "{status, select, visible {Visible} hidden {Hidden} pending {Pending} resolved {Resolved} dismissed {Dismissed} other {Unknown status}}",
   "@diningModerationState": {
-  "placeholders": {
-    "status": {
-      "type": "String"
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
     }
-  }
-},
+  },
   "diningName": "Name",
   "diningMapTencent": "Tencent Maps",
   "diningMapAmap": "Amap",
@@ -11489,8 +11570,12 @@
   "fitnessTimeValue": "{minutes} min {seconds} sec",
   "@fitnessTimeValue": {
     "placeholders": {
-      "minutes": {"type": "int"},
-      "seconds": {"type": "int"}
+      "minutes": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
     }
   },
   "fitnessMinuteUnit": "min",
@@ -11501,7 +11586,9 @@
   "fitnessRequired": "Enter {field}.",
   "@fitnessRequired": {
     "placeholders": {
-      "field": {"type": "String"}
+      "field": {
+        "type": "String"
+      }
     }
   },
   "fitnessReference": "Matches WHU's public calculator: seven weighted scores, rounded to an integer, plus up to 20 bonus points. For reference only; official results prevail.",
@@ -11964,5 +12051,111 @@
     }
   },
   "tongchuangMembers": "Members and requests",
-  "tongchuangNoDuties": "No duties yet. Add the first turn below."
+  "tongchuangNoDuties": "No duties yet. Add the first turn below.",
+  "cardTransactionsIncome": "Income",
+  "cardTransactionsExpense": "Expense",
+  "cardTransactionsNet": "Net flow",
+  "cardTransactionsItemCount": "{count} records",
+  "@cardTransactionsItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsOverview": "Data overview",
+  "cardTransactionsScopeMonth": "Month",
+  "cardTransactionsScopeSemester": "Semester",
+  "cardTransactionsScopeYear": "Year",
+  "cardTransactionsScopeAll": "Overview",
+  "cardTransactionsOverviewLoading": "Reading {period}…",
+  "@cardTransactionsOverviewLoading": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "cardTransactionsOverviewLoadedCount": "Loaded {count} transactions",
+  "@cardTransactionsOverviewLoadedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsOverviewEmpty": "No transactions available for statistics yet.",
+  "cardTransactionsOverviewAllTime": "All-time overview",
+  "cardTransactionsAvgDailyExpense": "Daily avg",
+  "cardTransactionsActiveDays": "{days} active days",
+  "@cardTransactionsActiveDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsTotalDiscount": "Saved discounts",
+  "cardTransactionsTrendTitle": "Spending trend",
+  "cardTransactionsTopTypesTitle": "Spending by type",
+  "cardTransactionsTopMerchantsTitle": "Top locations",
+  "cardTransactionsLargestExpense": "Largest single expense",
+  "cardTransactionsIncompleteNotice": "{count} day(s) may be capped by campus records.",
+  "@cardTransactionsIncompleteNotice": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsMonthLabel": "{year}/{month}",
+  "@cardTransactionsMonthLabel": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      },
+      "month": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsShortMonthLabel": "M{month}",
+  "@cardTransactionsShortMonthLabel": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsYearLabel": "{year}",
+  "@cardTransactionsYearLabel": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} Term {term}",
+  "@cardTransactionsSemesterLabel": {
+    "placeholders": {
+      "startYear": {
+        "type": "int"
+      },
+      "endYear": {
+        "type": "int"
+      },
+      "term": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsWeekLabel": "W{week}",
+  "@cardTransactionsWeekLabel": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTransactionsUnknownType": "Other transaction"
 }

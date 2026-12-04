@@ -2255,27 +2255,37 @@
   "hotUpdateAssetCurrent": "キャッシュ済み v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "未キャッシュ",
   "hotUpdateAssetRemote": "リモート v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256: {checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "{count} 件の尺度 · マニフェスト v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "未同期",
@@ -7266,7 +7276,9 @@
   "diningShopIdentifier": "店舗番号 {id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "推薦停止中の店舗",
@@ -9072,7 +9084,8 @@
   "campusSectionNetwork": "ネットワーク・ニュース",
   "campusSectionUngrouped": "未分類",
   "campusSectionHidden": "非表示",
-  "campusSectionHide": "セクションを非表示にする",   "campusSectionShow": "セクションを表示する",
+  "campusSectionHide": "セクションを非表示にする",
+  "campusSectionShow": "セクションを表示する",
   "campusSectionAdd": "グループを追加",
   "campusSectionDefaultName": "新しいグループ",
   "campusSectionDropHere": "ここにアプリをドロップ",
@@ -9544,5 +9557,32 @@
   "tongchuangConflictExam": "当日に試験あり · {detail}",
   "tongchuangConflictBusy": "当日に授業 {detail} 件",
   "tongchuangMembers": "メンバーと参加申請",
-  "tongchuangNoDuties": "当番はまだありません。最初の当番を追加しましょう。"
+  "tongchuangNoDuties": "当番はまだありません。最初の当番を追加しましょう。",
+  "cardTransactionsIncome": "収入",
+  "cardTransactionsExpense": "支出",
+  "cardTransactionsNet": "収支差額",
+  "cardTransactionsItemCount": "{count} 件",
+  "cardTransactionsOverview": "データ概要",
+  "cardTransactionsScopeMonth": "月",
+  "cardTransactionsScopeSemester": "学期",
+  "cardTransactionsScopeYear": "年",
+  "cardTransactionsScopeAll": "総覧",
+  "cardTransactionsOverviewLoading": "{period} を読み込み中…",
+  "cardTransactionsOverviewLoadedCount": "{count} 件の明細を取得済み",
+  "cardTransactionsOverviewEmpty": "集計できる取引明細がまだありません。",
+  "cardTransactionsOverviewAllTime": "全期間の概要",
+  "cardTransactionsAvgDailyExpense": "1日平均支出",
+  "cardTransactionsActiveDays": "利用 {days} 日",
+  "cardTransactionsTotalDiscount": "割引合計",
+  "cardTransactionsTrendTitle": "支出推移",
+  "cardTransactionsTopTypesTitle": "種別ごとの支出",
+  "cardTransactionsTopMerchantsTitle": "よく利用する場所",
+  "cardTransactionsLargestExpense": "単回最大支出",
+  "cardTransactionsIncompleteNotice": "{count} 日分の明細は上限により一部欠落している可能性があります。",
+  "cardTransactionsMonthLabel": "{year}年{month}月",
+  "cardTransactionsShortMonthLabel": "{month}月",
+  "cardTransactionsYearLabel": "{year}年",
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} 第{term}学期",
+  "cardTransactionsWeekLabel": "第{week}週",
+  "cardTransactionsUnknownType": "その他の取引"
 }

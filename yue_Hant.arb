@@ -1914,27 +1914,37 @@
   "hotUpdateAssetCurrent": "本機快取 v{version}",
   "@hotUpdateAssetCurrent": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetMissing": "尚未快取",
   "hotUpdateAssetRemote": "遠端 v{version}",
   "@hotUpdateAssetRemote": {
     "placeholders": {
-      "version": { "type": "int" }
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateAssetChecksum": "SHA-256：{checksum}",
   "@hotUpdateAssetChecksum": {
     "placeholders": {
-      "checksum": { "type": "String" }
+      "checksum": {
+        "type": "String"
+      }
     }
   },
   "hotUpdateScaleSummary": "{count} 個量表 · 清單 v{version}",
   "@hotUpdateScaleSummary": {
     "placeholders": {
-      "count": { "type": "int" },
-      "version": { "type": "int" }
+      "count": {
+        "type": "int"
+      },
+      "version": {
+        "type": "int"
+      }
     }
   },
   "hotUpdateScaleNotSynced": "尚未同步",
@@ -7260,7 +7270,9 @@
   "diningShopIdentifier": "食店編號 {id}",
   "@diningShopIdentifier": {
     "placeholders": {
-      "id": {"type": "int"}
+      "id": {
+        "type": "int"
+      }
     }
   },
   "diningSpotBans": "暫停推薦嘅食店",
@@ -9003,7 +9015,8 @@
   "campusSectionNetwork": "網絡同資訊",
   "campusSectionUngrouped": "未分組",
   "campusSectionHidden": "已隱藏",
-  "campusSectionHide": "隱藏分區",   "campusSectionShow": "顯示分區",
+  "campusSectionHide": "隱藏分區",
+  "campusSectionShow": "顯示分區",
   "campusSectionAdd": "新增分組",
   "campusSectionDefaultName": "新分組",
   "campusSectionDropHere": "將 App 拖到呢度",
@@ -9475,5 +9488,32 @@
   "tongchuangConflictExam": "當值嗰日有考試 · {detail}",
   "tongchuangConflictBusy": "當值嗰日有 {detail} 堂",
   "tongchuangMembers": "組員同入組申請",
-  "tongchuangNoDuties": "仲未有當值，開第一項啦。"
+  "tongchuangNoDuties": "仲未有當值，開第一項啦。",
+  "cardTransactionsIncome": "入帳",
+  "cardTransactionsExpense": "支出",
+  "cardTransactionsNet": "淨收支",
+  "cardTransactionsItemCount": "{count} 筆",
+  "cardTransactionsOverview": "數據總覽",
+  "cardTransactionsScopeMonth": "月",
+  "cardTransactionsScopeSemester": "學期",
+  "cardTransactionsScopeYear": "年",
+  "cardTransactionsScopeAll": "總覽",
+  "cardTransactionsOverviewLoading": "讀取緊 {period}…",
+  "cardTransactionsOverviewLoadedCount": "已經讀取 {count} 筆流水",
+  "cardTransactionsOverviewEmpty": "暫時冇可以統計嘅帳單流水。",
+  "cardTransactionsOverviewAllTime": "全部流水總覽",
+  "cardTransactionsAvgDailyExpense": "日均支出",
+  "cardTransactionsActiveDays": "消費咗 {days} 日",
+  "cardTransactionsTotalDiscount": "累計優惠",
+  "cardTransactionsTrendTitle": "支出趨勢",
+  "cardTransactionsTopTypesTitle": "消費類型分佈",
+  "cardTransactionsTopMerchantsTitle": "常去消費地點",
+  "cardTransactionsLargestExpense": "單筆最高支出",
+  "cardTransactionsIncompleteNotice": "有 {count} 日紀錄可能俾系統上限截斷咗。",
+  "cardTransactionsMonthLabel": "{year}年{month}月",
+  "cardTransactionsShortMonthLabel": "{month}月",
+  "cardTransactionsYearLabel": "{year}年",
+  "cardTransactionsSemesterLabel": "{startYear}-{endYear} 第{term}學期",
+  "cardTransactionsWeekLabel": "第{week}週",
+  "cardTransactionsUnknownType": "其他交易"
 }
