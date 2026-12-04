@@ -12157,5 +12157,84 @@
       }
     }
   },
-  "cardTransactionsUnknownType": "Other transaction"
+  "cardTransactionsUnknownType": "Other transaction",
+  "diningSubmissionDetails": "Submission details",
+  "diningSubmissionCoordinates": "Coordinates",
+  "diningSubmissionBoundarySummary": "{count} boundary polygon(s)",
+  "@diningSubmissionBoundarySummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionBatchSummary": "{count} dish(es)",
+  "@diningSubmissionBatchSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionHoursSummary": "{count} business hour rule(s)",
+  "@diningSubmissionHoursSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionExceptionsSummary": "{count} schedule exception(s)",
+  "@diningSubmissionExceptionsSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionFloorPlanSummary": "Floor plan ({count} element(s))",
+  "@diningSubmissionFloorPlanSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionCanvasSize": "Canvas size",
+  "diningSubmissionCategory": "Category",
+  "diningSubmissionMenuItemId": "Dish #{id}",
+  "@diningSubmissionMenuItemId": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionBuildingId": "Building #{id}",
+  "@diningSubmissionBuildingId": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionFloorId": "Floor #{id}",
+  "@diningSubmissionFloorId": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "diningSubmissionAreaId": "Area #{id}",
+  "@diningSubmissionAreaId": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "diningReportReasonLabel": "Report reason",
+  "diningReportDetailsLabel": "Additional details",
+  "diningSubmissionEmptyContent": "No structured fields"
 }
