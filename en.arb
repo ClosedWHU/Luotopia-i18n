@@ -11748,5 +11748,221 @@
         "type": "String"
       }
     }
-  }
+  },
+  "tongchuangTitle": "Campus circles",
+  "tongchuangCreate": "Create circle",
+  "tongchuangJoin": "Join by code",
+  "tongchuangEmpty": "Share free time and take turns with your circle.",
+  "tongchuangSync": "Sync timetable",
+  "tongchuangSynced": "Synced · {courses} classes · {exams} exams",
+  "@tongchuangSynced": {
+    "placeholders": {
+      "courses": {
+        "type": "int"
+      },
+      "exams": {
+        "type": "int"
+      }
+    }
+  },
+  "tongchuangName": "Circle name",
+  "tongchuangDorm": "Roommates",
+  "tongchuangStudy": "Study partners",
+  "tongchuangProject": "Course project",
+  "tongchuangFriends": "Close friends",
+  "tongchuangSakura": "Cherry blossom",
+  "tongchuangLake": "Lakeside",
+  "tongchuangPine": "Pine green",
+  "tongchuangApricot": "Apricot glow",
+  "tongchuangMist": "Morning mist",
+  "tongchuangPrivacy": "My sharing preferences",
+  "tongchuangNone": "Hide timetable",
+  "tongchuangBusy": "Free/busy only",
+  "tongchuangFull": "Full timetable",
+  "tongchuangShareExams": "Share my exams",
+  "tongchuangApproval": "Approve new members",
+  "tongchuangSeed": "Add starter duties",
+  "tongchuangCode": "Invite code",
+  "tongchuangRotate": "Generate new code",
+  "tongchuangExpires": "Expires {date}",
+  "@tongchuangExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangJoinRequest": "Request to join",
+  "tongchuangMuted": "Mute duty reminders",
+  "tongchuangPause": "Pause until {date}",
+  "@tongchuangPause": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangLeave": "Leave circle",
+  "tongchuangDissolve": "Dissolve circle",
+  "tongchuangMemberCount": "{count} members",
+  "@tongchuangMemberCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tongchuangQuiet": "Quiet hours · exams within 48h",
+  "tongchuangNextDuty": "My next duty · {title}",
+  "@tongchuangNextDuty": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangSchedule": "Timetables",
+  "tongchuangExams": "Exam radar",
+  "tongchuangDuties": "Duty roster",
+  "tongchuangNow": "Right now",
+  "tongchuangFreeSlots": "Shared free time",
+  "tongchuangMemberSchedules": "Member timetables",
+  "tongchuangSevenDays": "Next 7 days",
+  "tongchuangNextWeek": "Next week",
+  "tongchuangFree": "Free now",
+  "tongchuangInClass": "In class",
+  "tongchuangPrep": "Preparing for exams",
+  "tongchuangMasked": "In class · details private",
+  "tongchuangAvailability": "{free}/{total} free",
+  "@tongchuangAvailability": {
+    "placeholders": {
+      "free": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tongchuangFirstFinish": "First to finish · {name}",
+  "@tongchuangFirstFinish": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangLastFinish": "Last to finish · {name}",
+  "@tongchuangLastFinish": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangSameExam": "Same exam · +{count}",
+  "@tongchuangSameExam": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tongchuangNewDuty": "New duty",
+  "tongchuangWeekly": "Weekly rotation",
+  "tongchuangInterval": "Every few days",
+  "tongchuangOnDemand": "On demand",
+  "tongchuangSmart": "Next free slot",
+  "tongchuangFixed": "At a fixed time",
+  "tongchuangGuard": "Check for exam conflicts",
+  "tongchuangOrder": "Rotation order",
+  "tongchuangCurrent": "On duty · {name}",
+  "@tongchuangCurrent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangComplete": "Mark complete",
+  "tongchuangCover": "Cover this turn",
+  "tongchuangSwap": "Request swap",
+  "tongchuangSkip": "Skip this turn",
+  "tongchuangLedger": "Fairness ledger",
+  "tongchuangStats": "Done {done} · Covered {covered} · Balance {balance}",
+  "@tongchuangStats": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "covered": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "tongchuangActivity": "Recent activity",
+  "tongchuangBroom": "Sweeping",
+  "tongchuangTrash": "Take out rubbish",
+  "tongchuangWater": "Refill water",
+  "tongchuangSparkles": "Tidying up",
+  "tongchuangNoSlots": "No shared window of 45 minutes in this period.",
+  "tongchuangNoBlocks": "No shared classes in this window.",
+  "tongchuangNoExams": "No exams shared yet.",
+  "tongchuangChangesAt": "Changes at {time}",
+  "@tongchuangChangesAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangInTime": "In {duration}",
+  "@tongchuangInTime": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangEnded": "Finished",
+  "tongchuangGuardCount": "Exams within 48h · {count}",
+  "@tongchuangGuardCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tongchuangLastDone": "Last completed by {name}",
+  "@tongchuangLastDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangSwaps": "Swap requests",
+  "tongchuangAccept": "Accept swap",
+  "tongchuangWithdraw": "Withdraw request",
+  "tongchuangConflictExam": "Exam on duty day · {detail}",
+  "@tongchuangConflictExam": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangConflictBusy": "{detail} classes on duty day",
+  "@tongchuangConflictBusy": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangMembers": "Members and requests",
+  "tongchuangNoDuties": "No duties yet. Add the first turn below."
 }
