@@ -638,6 +638,11 @@
     }
   },
   "@@locale": "en",
+  "cloudBackupUndoRestore": "Undo restore",
+  "scoreCloudIncompatible": "Delete the old cloud backup to create a new one for a single WHU account.",
+  "cloudBackupConsentOffHint": "Turning this off deletes the cloud backup. Data on this device stays in place.",
+  "cloudBackupDelete": "Delete cloud backup",
+  "cloudBackupDeletePrompt": "Delete the cloud backup? Data on this device will be kept.",
   "emailModeChooserTitle": "How do you want to use email?",
   "emailModeChooserSubtitle": "You can switch between these later from inside the email feature.",
   "emailModeNativeTitle": "Native mail client",
@@ -10360,6 +10365,21 @@
   "courseCloudConsent": "Allow timetable sync for this account",
   "courseCloudUpload": "Upload local backup",
   "courseCloudRestore": "Restore cloud copy",
+  "courseCloudRestorePreview": "Restore preview",
+  "courseCloudHistory": "Backup history",
+  "courseCloudHistoryEmpty": "No older backups.",
+  "courseCloudHistoryRetention": "The cloud keeps the current backup and up to 5 earlier versions.",
+  "courseCloudDeleteVersionPrompt": "Delete this cloud backup version?",
+  "courseCloudPreviewCurrent": "Preview current backup",
+  "courseCloudRestoreAdditions": "Adds {groups, plural, one{1 folder} other{{groups} folders}} and {tables, plural, one{1 timetable} other{{tables} timetables}}",
+  "@courseCloudRestoreAdditions": {
+    "placeholders": {
+      "groups": {"type": "int"},
+      "tables": {"type": "int"}
+    }
+  },
+  "courseCloudAlreadyRestored": "This backup has already been restored on this device.",
+  "courseCloudRestoreEmpty": "This backup has no folders or timetables to restore.",
   "courseCloudReplace": "I reviewed the cloud version and confirm replacing it with local data.",
   "courseCloudCopy": "Restore into new folders and keep local timetables.",
   "courseCloudEmpty": "No cloud backup yet.",
@@ -11062,7 +11082,7 @@
   "appLockScopeCredentialCenter": "Credential Center",
   "scoreCloudTitle": "Grade cloud backup",
   "scoreCloudSubtitle": "Sync grade caches and GPA settings across devices",
-  "scoreCloudHint": "Backs up every WHU account's grade cache and GPA settings to this account (spoiler credentials excluded). Restoring overwrites the local grade caches with the cloud copy.",
+  "scoreCloudHint": "Back up grades and GPA settings for one linked WHU account. If you have several linked accounts, sign in to the one you want to back up or restore.",
   "scoreCloudConsent": "Sync grades for this account",
   "scoreCloudUpload": "Upload local grades",
   "scoreCloudRestore": "Restore cloud grades",
