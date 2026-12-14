@@ -83,6 +83,9 @@ KEEP_VALUES = {
     "Auth Epoch", "Logs", "Pause", "Bio", "Spam", "Webmail", "QR code",
     "Check-in", "Local", "Cloud", "Message…", "Menu", "Quiz", "Photo",
     "Volume", "Transport", "Description", "Classification", "Publication",
+    # "Promotion(s)" is the correct French spelling too (Latin loanword), so fr
+    # legitimately equals the template.
+    "Promotion", "Promotions",
     "Discussion", "Administration", "Target", "Reason", "Job",
     "Inactive", "Active", "Correct", "Point", "Escalator", "Permanent",
     "Maximum", "Minimum", "Points", "Cadence", "Distance (km)", "Microphone",
