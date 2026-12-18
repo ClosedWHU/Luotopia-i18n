@@ -7753,7 +7753,11 @@
   "diningRangeMin": "最低",
   "diningRangeMax": "最高",
   "diningRangeInvalid": "有効な範囲を入力してください",
-  "diningRangeHint": "空欄は制限なし。評価は0～5点です。指定項目の評価がない店舗は除外されます。",
+  "diningTagGroups": "タググループ",
+  "diningDishTags": "料理タグ",
+  "diningNewGroup": "新しいグループ",
+  "diningGroupName": "グループ名",
+  "diningRangeHint": "両端をドラッグして範囲を調整します。外端では制限なし。評価を指定すると未評価の店舗は除外されます。",
   "diningScopeAll": "すべて",
   "diningScopeCampus": "学内",
   "diningScopeOffCampus": "学外",
@@ -9854,5 +9858,9 @@
   "diningShopTypeName": "表示名",
   "diningShopTypeInactive": "無効",
   "diningShopTypeValidation": "表示名と未使用のコードを入力してください。コードは英小文字で始め、英小文字、数字、アンダースコアのみを使用してください。",
-  "diningShopTypesLoadFailed": "店舗の種類を読み込めませんでした。もう一度お試しください。"
+  "diningShopTypesLoadFailed": "店舗の種類を読み込めませんでした。もう一度お試しください。",
+  "diningRandomExclusions": "抽選から除外するタグ",
+  "diningRandomExclusionsHelp": "料理のタグを選択または追加します。いずれかのタグが付いた料理はメニューに残りますが、通常は抽選から除外されます。すべて削除すると制限が解除されます。",
+  "diningIncludeExcluded": "通常は除外する料理も含める",
+  "diningExclusionsSaved": "除外するタグを保存しました"
 }
