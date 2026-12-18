@@ -1,4 +1,17 @@
 {
+  "authWhuUnavailable": "현재 WHU 인증 서비스를 이용할 수 없습니다. 나중에 다시 시도하세요.",
+  "authWhuInvalidResponse": "WHU 인증 정보가 불완전합니다. 나중에 다시 시도하세요.",
+  "authWhuIdentityMismatch": "학번 또는 이름이 일치하지 않습니다. 현재 학교 계정을 확인하세요.",
+  "authCampusQueueTitle": "대기 중",
+  "authCampusQueueWait": "지금 등록이 혼잡합니다. 약 {seconds}초 더 기다려 주세요",
+  "@authCampusQueueWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authCampusQueueTimeout": "지금 등록이 혼잡합니다. 잠시 후 다시 시도하세요",
   "reviewGrants": "검토 권한",
   "reviewBoardRole": "게시판 관리자",
   "reviewHeadRole": "총괄 관리자",

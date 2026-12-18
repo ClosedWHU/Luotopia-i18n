@@ -1,4 +1,17 @@
 {
+  "authWhuUnavailable": "現在、武漢大学の認証サービスを利用できません。しばらくしてからお試しください。",
+  "authWhuInvalidResponse": "武漢大学からの認証情報が不完全です。しばらくしてからお試しください。",
+  "authWhuIdentityMismatch": "学籍番号または氏名が一致しません。現在の学内アカウントをご確認ください。",
+  "authCampusQueueTitle": "待機中",
+  "authCampusQueueWait": "ただいま登録が混み合っています。約 {seconds} 秒お待ちください",
+  "@authCampusQueueWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authCampusQueueTimeout": "ただいま登録が混み合っています。しばらくしてからもう一度お試しください",
   "reviewGrants": "審査権限",
   "reviewBoardRole": "掲示板モデレーター",
   "reviewHeadRole": "統括モデレーター",

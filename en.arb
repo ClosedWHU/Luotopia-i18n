@@ -1,4 +1,17 @@
 {
+  "authWhuUnavailable": "WHU authentication is temporarily unavailable. Try again later.",
+  "authWhuInvalidResponse": "WHU returned an incomplete identity response. Try again later.",
+  "authWhuIdentityMismatch": "The student ID or name does not match. Check your current WHU account.",
+  "authCampusQueueTitle": "In the queue",
+  "authCampusQueueWait": "Registration is busy right now. About {seconds} s left to wait.",
+  "@authCampusQueueWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authCampusQueueTimeout": "Registration is busy right now. Try again in a little while.",
   "reviewGrants": "Reviewer permissions",
   "reviewBoardRole": "Board moderator",
   "reviewHeadRole": "Head moderator",

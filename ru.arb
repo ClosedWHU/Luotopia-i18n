@@ -1,4 +1,17 @@
 {
+  "authWhuUnavailable": "Сервис авторизации WHU временно недоступен. Повторите попытку позже.",
+  "authWhuInvalidResponse": "WHU вернул неполные данные. Повторите попытку позже.",
+  "authWhuIdentityMismatch": "Номер студенческого билета или имя не совпадает. Проверьте текущую учётную запись WHU.",
+  "authCampusQueueTitle": "В очереди",
+  "authCampusQueueWait": "Сейчас много регистраций. Осталось ждать около {seconds} с.",
+  "@authCampusQueueWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authCampusQueueTimeout": "Сейчас много регистраций. Повторите попытку через некоторое время.",
   "reviewGrants": "Права модераторов",
   "reviewBoardRole": "Модератор раздела",
   "reviewHeadRole": "Главный модератор",

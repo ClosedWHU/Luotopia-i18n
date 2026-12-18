@@ -1,4 +1,17 @@
 {
+  "authWhuUnavailable": "Le service d’authentification de WHU est indisponible. Réessayez plus tard.",
+  "authWhuInvalidResponse": "Les informations d’identité reçues de WHU sont incomplètes. Réessayez plus tard.",
+  "authWhuIdentityMismatch": "Le numéro étudiant ou le nom ne correspond pas. Vérifiez votre compte WHU actuel.",
+  "authCampusQueueTitle": "Dans la file d’attente",
+  "authCampusQueueWait": "Les inscriptions sont chargées pour le moment. Encore environ {seconds} s d’attente.",
+  "@authCampusQueueWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authCampusQueueTimeout": "Les inscriptions sont chargées pour le moment. Réessayez dans un moment.",
   "reviewGrants": "Droits de modération",
   "reviewBoardRole": "Modérateur de rubrique",
   "reviewHeadRole": "Modérateur principal",

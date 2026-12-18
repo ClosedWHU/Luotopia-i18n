@@ -1,4 +1,17 @@
 {
+  "authWhuUnavailable": "武大認證服務暫時無法使用，請稍後再試",
+  "authWhuInvalidResponse": "武大認證服務傳回的資料不完整，請稍後再試",
+  "authWhuIdentityMismatch": "學號或姓名與認證資料不符，請核對目前的校園帳號",
+  "authCampusQueueTitle": "正在排隊",
+  "authCampusQueueWait": "註冊人數較多，預計還需等待約 {seconds} 秒",
+  "@authCampusQueueWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authCampusQueueTimeout": "註冊人數較多，請稍後再試",
   "reviewGrants": "審核權限",
   "reviewBoardRole": "分版版主",
   "reviewHeadRole": "總版主",

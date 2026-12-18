@@ -1,4 +1,17 @@
 {
+  "authWhuUnavailable": "武大认证服务暂时不可用，请稍后再试",
+  "authWhuInvalidResponse": "武大认证服务返回的信息不完整，请稍后再试",
+  "authWhuIdentityMismatch": "学号或姓名与认证信息不一致，请核对当前校园账号",
+  "authCampusQueueTitle": "正在排队",
+  "authCampusQueueWait": "注册人数较多，预计还需等待约 {seconds} 秒",
+  "@authCampusQueueWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authCampusQueueTimeout": "注册人数较多，请稍后重试",
   "reviewGrants": "审核权限",
   "reviewBoardRole": "分版版主",
   "reviewHeadRole": "总版主",
