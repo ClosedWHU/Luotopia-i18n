@@ -12548,7 +12548,35 @@
   "courseReviewsSemester": "Term (optional)",
   "courseReviewsTeachers": "Instructors",
   "aiScheduleDraftTitle": "Draft a schedule with AI",
-  "aiScheduleDraftDescription": "Type or paste a message, notice, or assignment. The text is sent to your configured AI provider. Review the draft in the editor before saving.",
+  "aiScheduleDraftDescription": "Paste text with one or more events. Your configured AI provider will process it so you can review and add events together.",
+  "aiScheduleDraftFound": "Events found: {count}",
+  "@aiScheduleDraftFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiScheduleDraftBack": "Edit text",
+  "aiScheduleDraftDeselect": "Deselect all",
+  "aiScheduleDraftAdd": "Add event",
+  "aiScheduleDraftBatch": "Add events ({count})",
+  "@aiScheduleDraftBatch": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiScheduleDraftFullEditor": "Full editor",
+  "aiScheduleDraftAdded": "Events added: {count}",
+  "@aiScheduleDraftAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "aiScheduleDraftInput": "Schedule source text",
   "aiScheduleDraftGenerate": "Generate draft",
   "aiScheduleDraftMissingDetails": "No schedule with a clear date was found. Add the activity and its date, then try again.",
