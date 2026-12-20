@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Detect "filler" translations in the Luotopia ARB files.
+"""Detect "filler" translations and duplicated keys in the Luotopia ARB files.
 
 Two classes of filler are forbidden:
 
@@ -10,6 +10,12 @@ Two classes of filler are forbidden:
    simplified-only glyphs. yue_Hans (Cantonese in simplified script) is not
    checked: formal written Cantonese legitimately uses Standard Written
    Chinese, so equality with Mandarin is not, by itself, filler.
+
+A catalog must also define every key once. JSON keeps only the last
+definition, so a key that arrives twice — added by hand, or repeated by a
+Weblate export — silently drops a translation. Every catalog is checked for
+that in both modes: it costs one read per file, and a duplicate is never only
+the business of the commit that happens to touch that key.
 
 Some values legitimately keep the same spelling everywhere: the Latin loanwords
 and technical terms listed in KEEP_VALUES (mirrored from the ``@@keep-english``
@@ -22,7 +28,7 @@ Usage:
     check_i18n.py --staged   # check only keys added/changed in the index
                              # (what the pre-commit hook runs)
 
-Exit code: 0 clean, 1 filler found.
+Exit code: 0 clean, 1 filler or a duplicated key found.
 """
 
 from __future__ import annotations
@@ -139,6 +145,23 @@ def _load(locale: str) -> dict:
         return json.load(handle)
 
 
+def _duplicate_keys(locale: str) -> list[str]:
+    """Top-level keys [locale] defines more than once, in order of appearance.
+
+    ``object_pairs_hook=list`` hands over the entries as written instead of
+    the dict a plain load builds, which is where the earlier definitions
+    would already be gone.
+    """
+    seen: set[str] = set()
+    duplicates: list[str] = []
+    with (ARB_DIR / f"{locale}.arb").open(encoding="utf-8") as handle:
+        for key, _value in json.load(handle, object_pairs_hook=list):
+            if key in seen and key not in duplicates:
+                duplicates.append(key)
+            seen.add(key)
+    return duplicates
+
+
 def _values(data: dict) -> dict[str, str]:
     return {
         key: value
@@ -225,6 +248,22 @@ def main() -> int:
 
     template = _values(_load(TEMPLATE))
     simplified = _values(_load(SIMPLIFIED))
+
+    duplicates = [
+        f"{locale}.arb: {key} is defined more than once "
+        f"(only the last definition takes effect)"
+        for locale in sorted({TEMPLATE, *TRANSLATED_LOCALES})
+        for key in _duplicate_keys(locale)
+    ]
+    if duplicates:
+        print("check_i18n: duplicated keys detected:")
+        for line in duplicates:
+            print(f"  {line}")
+        print(
+            "check_i18n: keep one definition per key. The last one is the one "
+            "in effect; drop the others."
+        )
+        return 1
 
     staged_mode = "--staged" in sys.argv
     staged = staged_keys() if staged_mode else {}
