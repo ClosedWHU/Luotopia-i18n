@@ -9997,5 +9997,56 @@
   "adminOrganizationsDisbandConfirm": "¿Disolver «{name}»? Esta acción no se puede deshacer.",
   "reviewCenterAllSubjects": "Todas las entidades",
   "reviewCenterUserSubject": "Usuarios",
-  "reviewCenterOrganizationSubject": "Organizaciones"
+  "reviewCenterOrganizationSubject": "Organizaciones",
+  "freeSlotsTitle": "Huecos libres",
+  "freeSlotsPickDate": "Elegir un día",
+  "freeSlotsPreviousDay": "Día anterior",
+  "freeSlotsNextDay": "Día siguiente",
+  "freeSlotsBackToToday": "Volver a hoy",
+  "freeSlotsOutsideTerm": "Fuera del calendario lectivo",
+  "freeSlotsOutsideTermHint": "Este día no hay clases programadas, así que no hay ninguna a la que asistir.",
+  "freeSlotsOwnClasses": "Tus clases",
+  "freeSlotsNoOwnClasses": "No tienes clases este día",
+  "freeSlotsNoFreeSlot": "Este día no hay ningún período libre. Solo cuenta el hueco que admite un período completo.",
+  "freeSlotOpenClassesCount": "{count} para asistir",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "Ninguna clase encaja en este hueco",
+  "freeSlotsLoadingCandidates": "Cargando el horario general…",
+  "freeSlotsNoTimetable": "Los huecos libres se calculan a partir de tus clases. Importa un horario o marca uno en la página del horario.",
+  "freeSlotsDisclaimer": "Los horarios publicados pueden cambiar. Confírmalo con el departamento antes de ir.",
+  "timetablePeriodRange": "Periodos {from}-{to}",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "Periodo {n}",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "Profesor sin anunciar",
+  "freeSlotsNoLocation": "Aula sin anunciar",
+  "freeSlotsTeachingWeek": "Semana lectiva {week}",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }

@@ -9987,5 +9987,56 @@
   "adminOrganizationsDisbandConfirm": "Распустить «{name}»? Это действие нельзя отменить.",
   "reviewCenterAllSubjects": "Все объекты",
   "reviewCenterUserSubject": "Пользователи",
-  "reviewCenterOrganizationSubject": "Организации"
+  "reviewCenterOrganizationSubject": "Организации",
+  "freeSlotsTitle": "Свободные окна",
+  "freeSlotsPickDate": "Выбрать день",
+  "freeSlotsPreviousDay": "Предыдущий день",
+  "freeSlotsNextDay": "Следующий день",
+  "freeSlotsBackToToday": "К сегодняшнему дню",
+  "freeSlotsOutsideTerm": "Вне учебного календаря",
+  "freeSlotsOutsideTermHint": "На эту дату занятий нет, поэтому посетить нечего.",
+  "freeSlotsOwnClasses": "Ваши занятия",
+  "freeSlotsNoOwnClasses": "В этот день занятий нет",
+  "freeSlotsNoFreeSlot": "В этот день нет свободных учебных периодов. Свободным считается только промежуток, вмещающий целый период.",
+  "freeSlotOpenClassesCount": "Можно посетить: {count}",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "В это окно ничего не помещается",
+  "freeSlotsLoadingCandidates": "Загрузка общего расписания…",
+  "freeSlotsNoTimetable": "Свободные окна рассчитываются по вашим занятиям. Сначала импортируйте расписание или отметьте его на странице расписания.",
+  "freeSlotsDisclaimer": "Опубликованное расписание может измениться. Перед визитом уточните у кафедры.",
+  "timetablePeriodRange": "Занятия {from}–{to}",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "Занятие {n}",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "Преподаватель не указан",
+  "freeSlotsNoLocation": "Аудитория не указана",
+  "freeSlotsTeachingWeek": "Учебная неделя {week}",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }

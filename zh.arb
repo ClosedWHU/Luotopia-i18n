@@ -10273,5 +10273,56 @@
   "adminOrganizationsDisbandConfirm": "确定解散“{name}”吗？此操作无法撤销。",
   "reviewCenterAllSubjects": "全部主体",
   "reviewCenterUserSubject": "用户",
-  "reviewCenterOrganizationSubject": "组织"
+  "reviewCenterOrganizationSubject": "组织",
+  "freeSlotsTitle": "空闲时段",
+  "freeSlotsPickDate": "选择日期",
+  "freeSlotsPreviousDay": "前一天",
+  "freeSlotsNextDay": "后一天",
+  "freeSlotsBackToToday": "回到今天",
+  "freeSlotsOutsideTerm": "不在教学周内",
+  "freeSlotsOutsideTermHint": "这一天没有排课，没有可以蹭的课。",
+  "freeSlotsOwnClasses": "我的课",
+  "freeSlotsNoOwnClasses": "这一天没有课",
+  "freeSlotsNoFreeSlot": "这一天没有完整的空闲节次。只有能容纳整节课的时间才算空闲时段。",
+  "freeSlotOpenClassesCount": "{count} 门可蹭",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "这个时段没有能蹭的课",
+  "freeSlotsLoadingCandidates": "正在加载全校课表…",
+  "freeSlotsNoTimetable": "空闲时段根据你自己的课计算。请先导入课程表，或在课程表页勾选要显示的课表。",
+  "freeSlotsDisclaimer": "排课信息来自已发布的全校课表，仍可能调整，出发前请与开课单位确认。",
+  "timetablePeriodRange": "第{from}-{to}节",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "第{n}节",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "教师未公布",
+  "freeSlotsNoLocation": "地点未公布",
+  "freeSlotsTeachingWeek": "第{week}教学周",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }

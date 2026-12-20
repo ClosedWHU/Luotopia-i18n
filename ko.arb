@@ -10018,5 +10018,56 @@
   "adminOrganizationsDisbandConfirm": "{name}을(를) 해산할까요? 이 작업은 되돌릴 수 없습니다.",
   "reviewCenterAllSubjects": "전체 대상",
   "reviewCenterUserSubject": "사용자",
-  "reviewCenterOrganizationSubject": "조직"
+  "reviewCenterOrganizationSubject": "조직",
+  "freeSlotsTitle": "공강 시간",
+  "freeSlotsPickDate": "날짜 선택",
+  "freeSlotsPreviousDay": "전날",
+  "freeSlotsNextDay": "다음 날",
+  "freeSlotsBackToToday": "오늘로 이동",
+  "freeSlotsOutsideTerm": "수업 기간 외",
+  "freeSlotsOutsideTermHint": "이 날짜에는 수업이 없어 방청할 수 있는 수업이 없어요.",
+  "freeSlotsOwnClasses": "내 수업",
+  "freeSlotsNoOwnClasses": "이날은 수업이 없어요",
+  "freeSlotsNoFreeSlot": "이날은 통째로 비는 교시가 없어요. 교시를 통째로 포함하는 시간만 공강으로 계산해요.",
+  "freeSlotOpenClassesCount": "방청 가능 {count}개",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "이 공강에 맞는 수업이 없어요",
+  "freeSlotsLoadingCandidates": "전체 시간표를 불러오는 중…",
+  "freeSlotsNoTimetable": "공강 시간은 내 수업을 기준으로 계산해요. 먼저 시간표를 가져오거나 시간표 페이지에서 표시할 시간표를 선택하세요.",
+  "freeSlotsDisclaimer": "게시된 시간표는 바뀔 수 있어요. 가기 전에 개설 학과에 확인하세요.",
+  "timetablePeriodRange": "{from}–{to}교시",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "{n}교시",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "교수자 미정",
+  "freeSlotsNoLocation": "강의실 미정",
+  "freeSlotsTeachingWeek": "{week}주차",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }

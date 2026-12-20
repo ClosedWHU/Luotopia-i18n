@@ -12684,5 +12684,56 @@
   "adminOrganizationsDisbandConfirm": "Disband {name}? This cannot be undone.",
   "reviewCenterAllSubjects": "All subjects",
   "reviewCenterUserSubject": "Users",
-  "reviewCenterOrganizationSubject": "Organizations"
+  "reviewCenterOrganizationSubject": "Organizations",
+  "freeSlotsTitle": "Free slots",
+  "freeSlotsPickDate": "Choose a day",
+  "freeSlotsPreviousDay": "Previous day",
+  "freeSlotsNextDay": "Next day",
+  "freeSlotsBackToToday": "Back to today",
+  "freeSlotsOutsideTerm": "Outside the teaching calendar",
+  "freeSlotsOutsideTermHint": "No classes are scheduled on this date, so there is nothing to sit in on.",
+  "freeSlotsOwnClasses": "Your classes",
+  "freeSlotsNoOwnClasses": "No classes on this day",
+  "freeSlotsNoFreeSlot": "No free period on this day. A slot only counts when it holds at least one whole period.",
+  "freeSlotOpenClassesCount": "{count} to sit in on",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "No class fits in this slot",
+  "freeSlotsLoadingCandidates": "Loading the published timetable…",
+  "freeSlotsNoTimetable": "Free slots are worked out from your own classes. Import a timetable or tick one on the timetable page first.",
+  "freeSlotsDisclaimer": "Published schedules can still change. Confirm with the department before you go.",
+  "timetablePeriodRange": "Periods {from}-{to}",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "Period {n}",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "Instructor not listed",
+  "freeSlotsNoLocation": "Room not listed",
+  "freeSlotsTeachingWeek": "Teaching week {week}",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }

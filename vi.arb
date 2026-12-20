@@ -10001,5 +10001,56 @@
   "adminOrganizationsDisbandConfirm": "Giải tán {name}? Thao tác này không thể hoàn tác.",
   "reviewCenterAllSubjects": "Tất cả đối tượng",
   "reviewCenterUserSubject": "Người dùng",
-  "reviewCenterOrganizationSubject": "Tổ chức"
+  "reviewCenterOrganizationSubject": "Tổ chức",
+  "freeSlotsTitle": "Khung giờ rảnh",
+  "freeSlotsPickDate": "Chọn ngày",
+  "freeSlotsPreviousDay": "Ngày trước",
+  "freeSlotsNextDay": "Ngày sau",
+  "freeSlotsBackToToday": "Về hôm nay",
+  "freeSlotsOutsideTerm": "Ngoài lịch học",
+  "freeSlotsOutsideTermHint": "Ngày này không có lịch dạy nên không có lớp nào để dự.",
+  "freeSlotsOwnClasses": "Lớp của bạn",
+  "freeSlotsNoOwnClasses": "Ngày này bạn không có lớp",
+  "freeSlotsNoFreeSlot": "Ngày này không có tiết trống nào. Chỉ khoảng thời gian chứa trọn một tiết mới được tính là rảnh.",
+  "freeSlotOpenClassesCount": "Có thể dự: {count} lớp",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "Không có lớp nào vừa khung giờ này",
+  "freeSlotsLoadingCandidates": "Đang tải lịch toàn trường…",
+  "freeSlotsNoTimetable": "Khung giờ rảnh được tính từ lớp của chính bạn. Hãy nhập thời khóa biểu hoặc đánh dấu một thời khóa biểu ở trang thời khóa biểu trước.",
+  "freeSlotsDisclaimer": "Lịch đã công bố vẫn có thể thay đổi. Hãy xác nhận với đơn vị mở lớp trước khi đi.",
+  "timetablePeriodRange": "Tiết {from}–{to}",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "Tiết {n}",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "Chưa công bố giảng viên",
+  "freeSlotsNoLocation": "Chưa công bố phòng học",
+  "freeSlotsTeachingWeek": "Tuần học {week}",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }

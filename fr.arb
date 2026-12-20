@@ -9997,5 +9997,56 @@
   "adminOrganizationsDisbandConfirm": "Dissoudre « {name} » ? Cette action est irréversible.",
   "reviewCenterAllSubjects": "Toutes les entités",
   "reviewCenterUserSubject": "Utilisateurs",
-  "reviewCenterOrganizationSubject": "Organisations"
+  "reviewCenterOrganizationSubject": "Organisations",
+  "freeSlotsTitle": "Créneaux libres",
+  "freeSlotsPickDate": "Choisir un jour",
+  "freeSlotsPreviousDay": "Jour précédent",
+  "freeSlotsNextDay": "Jour suivant",
+  "freeSlotsBackToToday": "Revenir à aujourd'hui",
+  "freeSlotsOutsideTerm": "Hors du calendrier des cours",
+  "freeSlotsOutsideTermHint": "Aucun cours n'est programmé à cette date, il n'y a donc rien à suivre en auditeur libre.",
+  "freeSlotsOwnClasses": "Vos cours",
+  "freeSlotsNoOwnClasses": "Pas de cours ce jour-là",
+  "freeSlotsNoFreeSlot": "Aucun créneau libre ce jour-là. Seul un intervalle contenant un créneau entier compte.",
+  "freeSlotOpenClassesCount": "{count} à suivre",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "Aucun cours ne rentre dans ce créneau",
+  "freeSlotsLoadingCandidates": "Chargement de l'emploi du temps général…",
+  "freeSlotsNoTimetable": "Les créneaux libres sont calculés à partir de vos cours. Importez un emploi du temps ou cochez-en un sur la page de l'emploi du temps.",
+  "freeSlotsDisclaimer": "Les horaires publiés peuvent encore changer. Confirmez auprès du département avant de vous déplacer.",
+  "timetablePeriodRange": "Créneaux {from}-{to}",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "Créneau {n}",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "Enseignant non indiqué",
+  "freeSlotsNoLocation": "Salle non indiquée",
+  "freeSlotsTeachingWeek": "Semaine de cours {week}",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }

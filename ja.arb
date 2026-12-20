@@ -10011,5 +10011,56 @@
   "adminOrganizationsDisbandConfirm": "「{name}」を解散しますか？この操作は取り消せません。",
   "reviewCenterAllSubjects": "すべての対象",
   "reviewCenterUserSubject": "ユーザー",
-  "reviewCenterOrganizationSubject": "組織"
+  "reviewCenterOrganizationSubject": "組織",
+  "freeSlotsTitle": "空きコマ",
+  "freeSlotsPickDate": "日を選択",
+  "freeSlotsPreviousDay": "前の日",
+  "freeSlotsNextDay": "次の日",
+  "freeSlotsBackToToday": "今日に戻る",
+  "freeSlotsOutsideTerm": "授業期間外",
+  "freeSlotsOutsideTermHint": "この日は授業が設定されていないため、聴講できる授業はありません。",
+  "freeSlotsOwnClasses": "自分の授業",
+  "freeSlotsNoOwnClasses": "この日は授業がありません",
+  "freeSlotsNoFreeSlot": "この日はまるごと空く限目がありません。限目をまるごと含む時間だけが空き時間になります。",
+  "freeSlotOpenClassesCount": "聴講可能 {count} 件",
+  "@freeSlotOpenClassesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotNoOpenClasses": "この空き時間に合う授業はありません",
+  "freeSlotsLoadingCandidates": "全学時間割を読み込み中…",
+  "freeSlotsNoTimetable": "空きコマは自分の授業から計算します。先に時間割をインポートするか、時間割ページで表示する時間割にチェックを付けてください。",
+  "freeSlotsDisclaimer": "掲載の時間割は変更されることがあります。参加する前に開講元に確認してください。",
+  "timetablePeriodRange": "第{from}～{to}時限",
+  "@timetablePeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "timetablePeriodSingle": "第{n}時限",
+  "@timetablePeriodSingle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeSlotsNoTeacher": "教員未定",
+  "freeSlotsNoLocation": "教室未定",
+  "freeSlotsTeachingWeek": "第{week}週",
+  "@freeSlotsTeachingWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  }
 }
