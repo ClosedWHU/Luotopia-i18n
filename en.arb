@@ -68,6 +68,7 @@
   "reviewCenterEmpty": "No pending items match these filters.",
   "reviewCenterPriority": "Priority",
   "reviewCenterOldest": "Longest waiting",
+  "reviewCenterNewest": "Newest first",
   "reviewCenterAssigned": "Assigned to me",
   "reviewCenterAlumni": "Alumni verification",
   "cardTransactionsOverviewStale": "These bills were last updated over a day ago.",
@@ -673,8 +674,6 @@
   "authLoginWithPasskey": "Sign in with Passkey",
   "authPasskeyPasswordlessAvailable": "Passwordless sign-in available",
   "authPasskeyVerificationOnly": "Verification only",
-  "authPasskeySecondFactor": "Require a second step after password",
-  "authPasskeySecondFactorHint": "After password sign-in, verify with an email code, authenticator app, or Passkey.",
   "authPasskeyPolicyFailed": "Could not change the second-step sign-in setting: {error}",
   "@authPasskeyPolicyFailed": {
     "placeholders": {
@@ -4566,9 +4565,12 @@
     }
   },
   "authSecurityTitle": "Security & two-factor authentication",
+  "authSecuritySection": "Account security",
+  "authSecuritySubtitle": "Manage two-factor authentication, recovery codes, authenticator apps and passkeys",
   "authTwoFactorTitle": "Two-factor authentication (2FA)",
-  "authTwoFactorEnabled": "Enabled: password sign-in needs a second step; Passkey sign-in stays passwordless",
-  "authTwoFactorDisabled": "Disabled: password sign-in may still need a second step if the setting below is on; Passkey sign-in stays passwordless",
+  "authTwoFactorHint": "When enabled, password sign-ins also require an email code, authenticator app, passkey or recovery code.",
+  "authTwoFactorEnabled": "Two-factor authentication enabled",
+  "authTwoFactorDisabled": "Two-factor authentication disabled",
   "authCurrentPassword": "Current password",
   "authPasskeys": "Passkeys",
   "authRegisterPasskey": "Register Passkey",
@@ -4983,7 +4985,8 @@
       }
     }
   },
-  "authApiCredentialsSubtitle": "Register Open Data Platform API keys exclusively in the Luotopia app.",
+  "authApiCredentialsSubtitle": "Create and manage Open Data API keys",
+  "openDataEndpointHint": "Use an API key to access the Open Data endpoint below.",
   "authChangePassword": "Change password",
   "authDeleteAccountStepVerifyTitle": "Verify your identity",
   "authDeleteAccountStepVerifySubtitle": "Deleting your account requires one more verification. Use any method enabled on your account.",
@@ -5011,7 +5014,6 @@
   "authDeleteAccountSuccess": "Account deleted",
   "authDeleteAccount2faRequired": "Your account has 2FA enabled — verify with another method.",
   "authDeleteAccount": "Delete account",
-  "authDeleteAccountWarning": "Are you sure you want to delete your account? This cannot be undone.",
   "authDeleteAccountConfirm": "Delete account",
   "authDeleteAccountFailed": "Failed to delete account: {error}",
   "@authDeleteAccountFailed": {
@@ -12226,6 +12228,7 @@
   "tongchuangApproval": "Approve new members",
   "tongchuangSeed": "Add starter duties",
   "tongchuangCode": "Invite code",
+  "tongchuangInvalidInviteCode": "No valid invite code found. Check the code and try again.",
   "tongchuangRotate": "Generate new code",
   "tongchuangExpires": "Expires {date}",
   "@tongchuangExpires": {
