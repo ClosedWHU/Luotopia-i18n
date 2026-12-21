@@ -12925,5 +12925,99 @@
   "resourceMyContributionsTab": "Contributions",
   "resourceAuthorizedDownloadsTab": "Authorized",
   "resourceAuthorizedEmpty": "No authorized downloads yet",
-  "resourceAuthorizedBadge": "Unlocked"
+  "resourceAuthorizedBadge": "Unlocked",
+  "campusAppCourseAudit": "Course Audit",
+  "courseAuditTitle": "Course Audit",
+  "courseAuditModeCurriculum": "By Curriculum",
+  "courseAuditModeCourse": "By Course",
+  "courseAuditModeFreeSlots": "Free Slots",
+  "courseAuditPrefSystematic": "Systematic",
+  "courseAuditPrefNearby": "Nearby",
+  "courseAuditPrefLargeClass": "Large Class",
+  "courseAuditSearchHint": "Search course, teacher, or department…",
+  "courseAuditAiGoalHint": "Optional: tell AI your goal (e.g. intro finance, stay nearby)",
+  "courseAuditRunAi": "AI Recommend",
+  "courseAuditEngineAi": "AI",
+  "courseAuditEngineLocal": "Local",
+  "courseAuditFallbackNotice": "AI unavailable; using local recommendations",
+  "courseAuditConflictFreeOnly": "Conflict-free only",
+  "courseAuditSelectCurriculum": "Select Major Curriculum",
+  "courseAuditChangeCurriculum": "Change",
+  "courseAuditCurriculumPlatform": "Curriculum Hub",
+  "courseAuditEmptyTitle": "No matching classes to audit",
+  "courseAuditEmptySubtitle": "Try another curriculum, keyword, or turn off conflict-free filter",
+  "courseAuditNotTeachingDay": "Selected date is outside teaching weeks",
+  "courseAuditReasonCompulsory": "Core Required",
+  "courseAuditReasonSelective": "Track Required",
+  "courseAuditReasonElective": "Elective",
+  "courseAuditReasonFreeSlot": "Fits free slot",
+  "courseAuditReasonSameBuilding": "Same building",
+  "courseAuditReasonSameCampus": "Same campus",
+  "courseAuditReasonLargeClass": "Large class",
+  "courseAuditReasonSeats": "Seats available",
+  "courseAuditReasonQuery": "Matches search",
+  "courseAuditReasonAi": "AI Pick",
+  "courseAuditSectionRange": "Period {start}-{end}",
+  "courseAuditHasConflict": "Conflicts",
+  "curriculumPlatformTitle": "Curriculum Hub",
+  "curriculumSearchHint": "Search college, major, track, or cohort…",
+  "curriculumUploadAction": "Upload PDF",
+  "curriculumUploadTitle": "Upload Curriculum",
+  "curriculumUploadPickFile": "Choose PDF / Word / Excel file",
+  "curriculumUploadCollegeHint": "College name",
+  "curriculumUploadYearHint": "Cohort year (e.g. 2026)",
+  "curriculumUploadSuccess": "Uploaded; server parsing started",
+  "curriculumUploadDeduplicated": "Identical document already exists",
+  "curriculumTrustOfficial": "Official",
+  "curriculumUseForAudit": "Audit with this curriculum",
+  "curriculumViewOriginalPdf": "View original PDF",
+  "curriculumFeedbackAction": "Report issue",
+  "curriculumFeedbackHint": "Describe what needs correction…",
+  "curriculumFeedbackSent": "Feedback submitted",
+  "curriculumEmptyTitle": "No curriculums yet",
+  "curriculumEmptySubtitle": "Upload a PDF or anonymously contribute from Study Status",
+  "studyStatusContributeTitle": "Contribute Anonymized Curriculum",
+  "studyStatusContributeSubtitle": "Strips student ID, grades, GPA & status; shares only your major's course tree",
+  "studyStatusContributeAction": "Contribute",
+  "studyStatusContributePreviewTitle": "Confirm Anonymized Contribution",
+  "studyStatusContributePreviewBody": "Ready to upload: {college} · {major} ({year}), {count} course definitions. Contains zero student ID, scores, GPA, or out-of-plan courses.",
+  "studyStatusContributeSuccess": "Contributed! Consensus progress: {current}/{threshold}",
+  "studyStatusContributePublished": "Contributed! Consensus reached and published",
+  "@courseAuditSectionRange": {
+    "placeholders": {
+      "start": {
+        "type": "int"
+      },
+      "end": {
+        "type": "int"
+      }
+    }
+  },
+  "@studyStatusContributePreviewBody": {
+    "placeholders": {
+      "college": {
+        "type": "String"
+      },
+      "major": {
+        "type": "String"
+      },
+      "year": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@studyStatusContributeSuccess": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "threshold": {
+        "type": "int"
+      }
+    }
+  },
+  "curriculumTrustCommunity": "Community"
 }
