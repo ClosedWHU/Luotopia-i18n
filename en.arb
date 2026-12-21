@@ -5026,7 +5026,13 @@
   "authSocialUnbound": "Sign in to Luotopia first, then link this account under Third-party sign-in.",
   "authSocialFailed": "Could not complete authorization. Return to Luotopia and try again.",
   "authSocialWith": "Continue with {name}",
-  "@authSocialWith": {"placeholders":{"name":{"type":"String"}}},
+  "@authSocialWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "authSocialEmpty": "No third-party sign-in methods available",
   "hamAccountTitle": "Ham account",
   "hamAccountDescription": "Connect Ham to let Luotopia Server submit supported data on your behalf. Ham credentials stay encrypted on the server and are never exposed to this device.",
@@ -7192,10 +7198,6 @@
   "aiToolNameMajorInfoDetail": "Major Detail",
   "aiToolNameVoteTicketList": "Ticket Activities",
   "aiToolNameVoteTicketDetail": "Ticket Detail",
-
-
-
-
   "aiToolNameDiningSearch": "Dining Search",
   "aiToolNameDiningMenu": "Dining Menu",
   "aiToolNameDiningHours": "Dining Hours",
@@ -7229,7 +7231,6 @@
   "aiToolNameSettingsSaveThemeMode": "Settings Save Theme Mode",
   "aiToolNameWeatherCurrent": "Weather Current",
   "aiToolNameWeatherForecast": "Weather Forecast",
-
   "aiToolNameAgendaQuery": "Agenda Query",
   "aiToolNameAgendaToggleCompleted": "Agenda Toggle Completed",
   "aiToolNameStudyStatusQuery": "Study Status Query",
@@ -7262,7 +7263,6 @@
   "aiToolNameWeatherPollen": "Weather Pollen",
   "aiToolNameWebFetch": "Web Fetch",
   "aiToolNameWebSearch": "Web Search",
-
   "aiRequestCancelled": "Request cancelled.",
   "majorInfoLegendOver10": "Over 10%",
   "courseWeekRangeAll": "{range} wks",
@@ -7575,7 +7575,6 @@
   "aiToolResultInterventionRequired": "Intervention required",
   "aiToolResultInternalError": "Internal error",
   "aiToolResultTruncated": "Truncated",
-
   "aiAgentFailureNotConfigured": "Please complete AI configuration in Settings first.",
   "aiAgentFailureFormatUnsupported": "Current AI service configuration does not support Agent mode.",
   "aiAgentFailureAbnormalResponse": "AI service returned an abnormal response. No unconfirmed operations were executed. Please try again.",
@@ -10145,7 +10144,13 @@
   "medicationNmpaSource": "China NMPA · Drug registrations",
   "medicationDailyMedSource": "U.S. DailyMed · Drug labels",
   "medicationDailyMedSearch": "Search DailyMed for “{drug}”",
-  "@medicationDailyMedSearch": {"placeholders": {"drug": {"type": "String"}}},
+  "@medicationDailyMedSearch": {
+    "placeholders": {
+      "drug": {
+        "type": "String"
+      }
+    }
+  },
   "medicationSourceOpenFailed": "Could not open the drug information site",
   "menstrualReportExport": "Export cycle report (PDF)",
   "menstrualReportTitle": "Menstrual cycle report",
@@ -10153,7 +10158,13 @@
   "menstrualReportFailed": "Could not export the cycle report",
   "medicationBatchSelect": "Select doses",
   "medicationBatchCount": "{count, plural, one{1 dose selected} other{{count} doses selected}}",
-  "@medicationBatchCount": {"placeholders": {"count": {"type": "int"}}},
+  "@medicationBatchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "medicationSnoozeDefault": "Use notification settings",
   "medicationDoseHistory": "Dose history",
   "medicationStockHistory": "Stock history",
@@ -10166,7 +10177,14 @@
   "menstrualSymptomsByCycleDay": "Symptoms by cycle day",
   "menstrualCycleComparisonLengths": "Cycle: {cycle} days · Period: {period} days",
   "@menstrualCycleComparisonLengths": {
-    "placeholders": {"cycle": {"type": "int"}, "period": {"type": "int"}}
+    "placeholders": {
+      "cycle": {
+        "type": "int"
+      },
+      "period": {
+        "type": "int"
+      }
+    }
   },
   "medicationMarkTaken": "Mark as taken",
   "medicationNoScheduledDoses": "No doses scheduled today or tomorrow",
@@ -10175,7 +10193,11 @@
   "menstrualSymptomFrequency": "Days with symptoms over the last six months",
   "menstrualSymptomSeverity": "Severity {level} of 5",
   "@menstrualSymptomSeverity": {
-    "placeholders": {"level": {"type": "int"}}
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
   },
   "medicationRefillTitle": "Refill stock",
   "medicationRefillPrompt": "Remaining amount after refill",
@@ -10601,8 +10623,12 @@
   "courseCloudRestoreAdditions": "Adds {groups, plural, one{1 folder} other{{groups} folders}} and {tables, plural, one{1 timetable} other{{tables} timetables}}",
   "@courseCloudRestoreAdditions": {
     "placeholders": {
-      "groups": {"type": "int"},
-      "tables": {"type": "int"}
+      "groups": {
+        "type": "int"
+      },
+      "tables": {
+        "type": "int"
+      }
     }
   },
   "courseCloudAlreadyRestored": "This backup has already been restored on this device.",
@@ -11364,7 +11390,13 @@
   "agendaRecordsCopyDevice": "Copy items from this device",
   "agendaRecordsSyncNow": "Sync now",
   "agendaRecordsPending": "{count, plural, one{1 change to sync} other{{count} changes to sync}}",
-  "@agendaRecordsPending": {"placeholders": {"count": {"type": "int"}}},
+  "@agendaRecordsPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "agendaRecordsPaused": "Agenda sync is paused",
   "agendaRecordsDisable": "Turn off and clear cloud agenda",
   "agendaRecordsDisableHint": "This deletes synced items and changes from the account. The agenda on this device stays available.",
@@ -12580,7 +12612,6 @@
     }
   },
   "diningDeleteShopConfirm": "Deleting this shop removes it from the map and recommendations. Continue?",
-
   "courseReviewsEditorEligibilityReady": "Your verified record allows you to review this course.",
   "courseReviewsEditorEligibilityMissing": "This course is not present in your verified record. Sync your record before reviewing.",
   "courseReviewsDifficulty": "Difficulty",
@@ -12687,8 +12718,8 @@
   "adminOrganizationsResetBio": "Reset bio",
   "adminOrganizationsMemberSearch": "Search a user to add",
   "adminOrganizationsMemberRole": "Member role",
-  "adminOrganizationsRemoveMember": "Remove member"
-  ,"forumProfileMutedNotice": "This account is currently muted.",
+  "adminOrganizationsRemoveMember": "Remove member",
+  "forumProfileMutedNotice": "This account is currently muted.",
   "forumProfileBannedNotice": "Posts and comments from this account cannot be viewed.",
   "organizationMutedNotice": "This organization is currently muted.",
   "organizationBannedNotice": "Posts and comments from this organization cannot be viewed.",
@@ -12758,5 +12789,141 @@
   "adminAnalyticsDisabled": "Disabled",
   "adminAnalyticsNotConfigured": "Aptabase is not configured",
   "adminAnalyticsOpenDashboard": "Open Aptabase dashboard",
-  "adminAnalyticsViewReports": "View analytics reports"
+  "adminAnalyticsViewReports": "View analytics reports",
+  "tongchuangQrCode": "QR Code",
+  "tongchuangScanCardHint": "Scan a group invite QR code to preview and join",
+  "tongchuangExamSoon": "{title} exam starting soon",
+  "@tongchuangExamSoon": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangExamInDaysHours": "{title} exam in {days}d {hours}h",
+  "@tongchuangExamInDaysHours": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "hours": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangExamInHours": "{title} exam in {hours}h",
+  "@tongchuangExamInHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "tongchuangUpcomingExamsCount": "{count} upcoming exams",
+  "@tongchuangUpcomingExamsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tongchuangExamPeersMore": "{name} and {count} classmates",
+  "@tongchuangExamPeersMore": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "courseNoticeUnread": "Unread",
+  "courseNoticeOpen": "Open",
+  "courseNoticeCategoryLabel": "Category",
+  "courseNoticeOutcomeLabel": "Outcome",
+  "courseNoticeTimeLabel": "Time",
+  "courseNoticeReadAtLabel": "Read at",
+  "courseNoticeVersionLabel": "Version",
+  "resourceLibraryAssignCourses": "Assign courses",
+  "resourceLibraryAssignCoursesTitle": "{category} · Assign courses",
+  "@resourceLibraryAssignCoursesTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "resourceLibrarySelectedCoursesCount": "{count} selected",
+  "@resourceLibrarySelectedCoursesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resourceKarmaCostLabel": "Karma cost (0 = free)",
+  "resourceKarmaCostHint": "Others spend this Karma to unlock download or link access",
+  "resourceMoreOptions": "More options (optional)",
+  "resourceDefaultAuthorHint": "Default author: {name}",
+  "@resourceDefaultAuthorHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "resourceRedeemDownloadTitle": "Redeem to download",
+  "resourceRedeemDownloadConfirm": "Spend {cost} Karma to unlock this resource? Subsequent downloads are free.",
+  "@resourceRedeemDownloadConfirm": {
+    "placeholders": {
+      "cost": {
+        "type": "int"
+      }
+    }
+  },
+  "resourceRedeemLinkTitle": "Redeem link access",
+  "resourceRedeemLinkConfirm": "Spend {cost} Karma to unlock this resource link? Subsequent visits are free.",
+  "@resourceRedeemLinkConfirm": {
+    "placeholders": {
+      "cost": {
+        "type": "int"
+      }
+    }
+  },
+  "resourcePayKarmaAction": "Pay {cost} Karma",
+  "@resourcePayKarmaAction": {
+    "placeholders": {
+      "cost": {
+        "type": "int"
+      }
+    }
+  },
+  "resourcePayKarmaDownload": "Pay {cost} Karma & Download",
+  "@resourcePayKarmaDownload": {
+    "placeholders": {
+      "cost": {
+        "type": "int"
+      }
+    }
+  },
+  "resourcePayKarmaOpen": "Pay {cost} Karma & Open",
+  "@resourcePayKarmaOpen": {
+    "placeholders": {
+      "cost": {
+        "type": "int"
+      }
+    }
+  },
+  "resourceViewFullDetails": "Full details",
+  "resourceMyContributionsTab": "Contributions",
+  "resourceAuthorizedDownloadsTab": "Authorized",
+  "resourceAuthorizedEmpty": "No authorized downloads yet",
+  "resourceAuthorizedBadge": "Unlocked"
 }
