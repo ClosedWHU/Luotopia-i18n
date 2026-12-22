@@ -1714,7 +1714,7 @@
   "settingsHomeCellSize": "Cell size",
   "settingsHomeItemAppearance": "Item appearance",
   "settingsLabsTitle": "Labs",
-  "settingsLabsSubtitle": "Experimental options for design language, palette and font weight",
+  "settingsLabsSubtitle": "Design language, colors, font, size and weight",
   "settingsHomePreview": "Preview",
   "settingsHomeSectionTitle": "Home settings",
   "settingsHomeTimeGridSettings": "Time Grid Settings",
@@ -2821,7 +2821,8 @@
   "libraryClickForDetails": "Tap to view floor and seat details",
   "globalTimetableTitle": "Global Timetable",
   "globalTimetableCourseMatching": "Course matching",
-  "globalTimetableLocalImport": "Import to this device",
+  "globalTimetableDownloadArchive": "Download from archive",
+  "globalTimetableLocalImport": "Import from the academic system",
   "globalTimetableLocalImportMessage": "Download and save {year}-{nextYear}, term {term}, directly from the WHU education system on this device. The data and your education session will not be uploaded to Luotopia. Local data will be used before cloud data for search and filtering.",
   "@globalTimetableLocalImportMessage": {
     "placeholders": {
@@ -2849,6 +2850,7 @@
   "globalTimetableLocalUnsupported": "Local timetable import is not available on this platform.",
   "globalTimetableSourceLocal": "Local",
   "globalTimetableSourceCloud": "Cloud",
+  "globalTimetableContribute": "Contribute",
   "globalTimetableContributionTitle": "Contribute the university-wide timetable",
   "globalTimetableContributionMessage": "Authorize Luotopia with a one-time WHU CAS ticket. The server worker will import {year}-{nextYear}, term {term}, directly from the WHU education system in the background. Your WHU identity must match the one bound to your Luotopia account.",
   "@globalTimetableContributionMessage": {
@@ -4517,6 +4519,7 @@
   "logConsolePause": "Pause",
   "logConsoleResume": "Resume",
   "logConsoleFollowTail": "Follow the newest entry",
+  "logConsoleSwitchTheme": "Switch theme",
   "logConsoleMore": "More actions",
   "logConsoleEmpty": "No log entries yet",
   "logConsoleEmptyHint": "Entries appear here as the app writes them. Detailed traces are off by default; enable a category under {section} to record more.",
@@ -5671,6 +5674,8 @@
   "organizationBylineHint": "The post will show the organization’s name and your nickname.",
   "organizationPersonalDraft": "Drafts are personal. Saving switches the posting identity to your own account.",
   "forumComposeAsSelf": "As myself",
+  "forumComposeChooseIdentity": "Choose posting identity",
+  "forumComposePersonal": "Personal",
   "forumComposeAsSelfSubtitle": "Post as myself",
   "forumChooseBoardHint": "Choose where this post appears",
   "forumAiBoardTitle": "Suggest a board with AI",
@@ -7113,7 +7118,7 @@
       }
     }
   },
-  "globalTimetableDownloadsHint": "Semester archives come from the WHU-Master-Timetable archive site. Downloaded semesters stay searchable offline.",
+  "globalTimetableDownloadsHint": "Save a semester’s timetable to search it offline.",
   "globalTimetableDownloadsRemoteInfo": "{count} courses · {size}",
   "@globalTimetableDownloadsRemoteInfo": {
     "placeholders": {
@@ -8693,7 +8698,19 @@
   "adminTaskCenterReplayed": "Re-queued",
   "adminTaskCenterDeleteFailureConfirm": "Delete this failure record?",
   "adminTaskCenterDeleteJobConfirm": "Delete this import job and free the semester?",
-  "adminTaskCenterContributor": "Contributor",
+  "adminTaskCenterUser": "User",
+  "adminTaskCenterUserId": "User ID",
+  "adminTaskCenterTaskId": "Task ID",
+  "adminTaskCenterAction": "Action",
+  "adminTaskCenterFailureId": "Failure ID",
+  "adminTaskCenterWorkerId": "Worker ID",
+  "adminTaskCenterModerate": "Moderate text",
+  "adminTaskCenterImportReviews": "Import course reviews",
+  "adminTaskCenterSearchIndex": "Update search index",
+  "adminTaskCenterRemap": "Rematch transcript courses",
+  "adminTaskCenterUpload": "Upload",
+  "adminTaskCenterFailedAt": "Failed at",
+  "adminTaskCenterRecord": "Moderation record",
   "adminTaskCenterQueueLabel": "Queue",
   "adminTaskCenterCreatedAt": "Created at {time}",
   "@adminTaskCenterCreatedAt": {
