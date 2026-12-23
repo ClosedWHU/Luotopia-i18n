@@ -13129,5 +13129,29 @@
   "homeAgendaDeleteCourseHint": "All occurrences of this course",
   "homeAgendaDeleteTime": "Delete courses at this time",
   "homeAgendaDeleteTimeHint": "Same weekday and starting period",
-  "repairInvalid": "Invalid record"
+  "repairInvalid": "Invalid record",
+  "aiComposerSetup": "Tap here to set up an AI model provider",
+  "maasFetchKey": "Get it from the WHU MaaS platform",
+  "maasPickKey": "Choose an API key",
+  "maasNoKey": "You don’t have an API key yet",
+  "maasApplyKey": "Apply at the WHU service hall",
+  "maasSignInRequired": "Sign in to your WHU account to get your API key",
+  "maasKeyUnreadable": "Couldn’t read a key from the platform. Enter it manually.",
+  "maasLoadModels": "Verify key and load models",
+  "maasNoModels": "The platform returned no available models",
+  "maasPickModel": "{model} is not available. Choose another model.",
+  "@maasPickModel": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "maasRequestFailed": "The request to the WHU MaaS platform failed",
+  "maasUnreachable": "Can’t reach the WHU MaaS platform",
+  "maasTimedOut": "The WHU MaaS platform took too long to respond",
+  "maasRateLimited": "Too many requests. Try again later.",
+  "maasHelp": "This platform is only available on the campus network. Off campus, turn on the VPN first. If it still fails, check that your API key is valid or try again later.",
+  "maasHelpVpnConnected": "The VPN is connected. Check that your API key is valid or try again later.",
+  "maasOpenVpn": "Open VPN"
 }
