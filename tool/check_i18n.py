@@ -84,6 +84,12 @@ KEEP_VALUES = {
     # "Dose" and "Injection" are the correct French/Portuguese spellings too
     # (Latin medical loanwords), so fr/pt legitimately equal the template.
     "Dose", "Injection", "Longitude", "Latitude", "Machines",
+    # Map-provider names and data-format labels retain their official spelling.
+    "Tencent Maps", "Baidu Maps", "Amap", "JSON",
+    # These words have the same established spelling in the affected Romance
+    # locales and are translated where their inflection differs.
+    "Visible", "Urgent", "Note", "Destination",
+    "Latitude {lat}, longitude {lon}",
     # Placeholder-only format string, identical in every locale by design.
     "+{delay} · {dose}",
     "Auth Epoch", "Logs", "Pause", "Bio", "Spam", "Webmail", "QR code",
