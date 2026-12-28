@@ -1007,6 +1007,8 @@
   "campusAppMessages": "Messages",
   "messagesTabAll": "All",
   "messagesTabNotifications": "Notifications",
+  "messagesInAppTitle": "In-app messages",
+  "messagesInAppSubtitle": "Messages and notifications inside Luotopia",
   "messagesTabTodo": "To-Do",
   "messagesFilter": "Filter",
   "messagesFilterSource": "Source",
@@ -1693,6 +1695,7 @@
   "settingsSpeechNavigationCueLead": "Turn cue lead distance (m)",
   "settingsGeneral": "General",
   "settingsGeneralEntrySubtitle": "Navigation, notifications and cache",
+  "settingsSearchPathSeparator": " · ",
   "settingsGeneralEntryTitle": "General",
   "settingsPrivacySecurityEntryTitle": "Privacy & security",
   "settingsPrivacySecurityEntrySubtitle": "Permissions, app lock and device trust",
@@ -2650,6 +2653,7 @@
   "scorePageTotalCredits": "Total Credits",
   "scorePageGetFailed": "Failed to fetch scores",
   "scorePageSettings": "Score Settings",
+  "scorePageSemesterGrades": "Semester Grades",
   "scorePageGpaStandard": "GPA Calculation Standard",
   "scorePageGpaStandardHint": "Total and group GPA will be recalculated upon switching",
   "scorePageStandardWhu": "WHU 2021+ Standard",
@@ -5840,6 +5844,50 @@
   "forumAdminLogActionRestore": "Restore post",
   "forumAdminLogActionApprove": "Approve post",
   "forumNotificationsTitle": "Forum notifications",
+  "forumNotificationsMessagesTab": "Forum messages",
+  "forumNotificationsSubmissionsTab": "My submissions",
+  "notificationDeleteTitle": "Remove notification",
+  "notificationDeleteConfirmation": "Remove this notification from your inbox?",
+  "notificationDeleteDontAskAgain": "Do not ask again",
+  "notificationCategoryAll": "All categories",
+  "notificationCategorySocial": "Social",
+  "socialNotificationsEmpty": "No social notifications yet.",
+  "socialNewFollower": "New follower",
+  "socialUnknownActor": "Someone",
+  "socialFollow": "{name} followed you",
+  "@socialFollow": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "socialFollowBack": "{name} followed you back",
+  "@socialFollowBack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "socialDirectMessage": "{name} sent you a message",
+  "@socialDirectMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationCategoryCourse": "Course",
+  "notificationCategoryCalendar": "Calendar",
+  "notificationCategoryTimetable": "Timetable",
+  "notificationCategoryReview": "Course reviews",
+  "notificationCategoryTongchuang": "Tongchuang",
+  "notificationCategorySystem": "System",
+  "notificationTypeFilter": "Filter type",
+  "notificationTypeAll": "All types",
+  "notificationTypeFollow": "Follow",
+  "notificationTypeCourseUpdate": "Course update",
   "forumNotificationsEmpty": "You have no forum notifications.",
   "forumNotificationsMarkAllRead": "Mark all read",
   "forumNotificationRead": "Read",
@@ -6188,7 +6236,10 @@
   "wakeupShareFileDescription": "Export a Wakeup schedule file",
   "webViewErrorTitle": "Unable to open page",
   "webViewLoadFailed": "Page failed to load. Please check your network connection and try again.",
-  "webViewLoadingPage": "Loading page...",
+  "webViewCertificateTitle": "Certificate warning",
+  "webViewCertificateMessage": "The certificate for {host} could not be verified. Ignore this check while this page is open?",
+  "webViewCertificateIgnoreDomain": "Ignore this domain",
+  "webViewCertificateIgnoreAll": "Ignore all domains",  "webViewLoadingPage": "Loading page...",
   "webViewPreparationFailed": "Page preparation failed: {error}",
   "@webViewPreparationFailed": {
     "placeholders": {
@@ -7021,6 +7072,10 @@
   "forumModerationKarmaReason": "Karma reason",
   "forumModerationMute24h": "Mute for 24 hours",
   "forumModerationReason": "Reason",
+  "forumModerationMuteUser": "Mute user",
+  "forumModerationAdjustKarma": "Adjust karma",
+  "forumModerationKarmaDelta": "Karma change",
+  "forumModerationCompleted": "Action completed",
   "forumModerationKarmaAdjustmentOptional": "Karma adjustment (optional)",
   "forumModerationClaim": "Claim",
   "forumModerationRelease": "Release",
@@ -9932,6 +9987,8 @@
     }
   },
   "examSeatLabel": "Seat",
+  "examSeatShortLabel": "No.{seat}",
+  "@examSeatShortLabel": {"placeholders": {"seat": {"type": "String"}}},
   "examImportSuccess": "Imported {count} exams",
   "@examImportSuccess": {
     "placeholders": {
@@ -14046,5 +14103,18 @@
   "reviewRecordQueuedAt": "Queued at",
   "reviewRecordKind": "Review type",
   "reviewMetricsLoadFailed": "Couldn’t load your review statistics.",
-  "diningShopTypeChanged": "This type changed. Check the current name and status before saving again."
+  "diningShopTypeChanged": "This type changed. Check the current name and status before saving again.",
+  "adminAnnouncementsTitle": "Announcements",
+  "adminAnnouncementsSubtitle": "Create and manage system announcements.",
+  "adminAnnouncementsNew": "New announcement",
+  "adminAnnouncementsEdit": "Edit announcement",
+  "adminAnnouncementsBody": "Announcement body",
+  "adminAnnouncementsLink": "Link",
+  "adminAnnouncementsImportance": "Importance",
+  "adminAnnouncementsPublish": "Publish",
+  "adminAnnouncementsRetract": "Retract",
+  "adminAnnouncementsResetUnread": "Mark all users as unread after saving",
+  "adminAnnouncementsRetractMessage": "Retracting removes this announcement from every user inbox.",
+  "adminSystemLogsSubtitle": "View and search centralized administrative logs.",
+  "adminSystemLogsUnavailable": "Centralized logging is not configured on this server."
 }
